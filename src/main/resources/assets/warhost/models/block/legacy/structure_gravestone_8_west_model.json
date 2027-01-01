@@ -1,0 +1,6 @@
+{
+    "parent": "warhost:block/structure/gravestone_8",
+    "textures": {
+        "0": "warhost:blocks/structure/gravestone_8"
+    }
+}

@@ -1,0 +1,23 @@
+{
+  "parent": "warhost:item/legacy/npc_bard_instrument_lute_item",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "warhost:item/legacy/npc_bard_instrument_flute_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2
+      },
+      "model": "warhost:item/legacy/npc_bard_instrument_harp_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3
+      },
+      "model": "warhost:item/legacy/npc_bard_instrument_drum_item"
+    }
+  ]
+}

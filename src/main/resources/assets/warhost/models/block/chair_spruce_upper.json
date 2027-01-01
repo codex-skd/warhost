@@ -1,0 +1,6 @@
+{
+  "parent": "warhost:block/chair_upper",
+  "textures": {
+    "planks": "minecraft:block/spruce_planks"
+  }
+}

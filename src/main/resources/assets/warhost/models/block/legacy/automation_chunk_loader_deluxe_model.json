@@ -1,0 +1,8 @@
+{
+    "parent": "minecraft:block/cube_bottom_top",
+    "textures": {
+        "bottom": "warhost:blocks/automation/chunk_loader_deluxe_bottom",
+        "top": "warhost:blocks/automation/chunk_loader_deluxe_top",
+        "side": "warhost:blocks/automation/chunk_loader_deluxe_side"
+    }
+}

@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": {"model": "warhost:block/legacy/automation_warehouse_crafting_model"},
+    "facing=east": {"model": "warhost:block/legacy/automation_warehouse_crafting_model", "y": 90},
+    "facing=south": {"model": "warhost:block/legacy/automation_warehouse_crafting_model", "y": 180},
+    "facing=west": {"model": "warhost:block/legacy/automation_warehouse_crafting_model", "y": 270}
+  }
+}

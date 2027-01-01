@@ -1,0 +1,13 @@
+{
+    "variants": {
+        "variant=armor_stone": {
+            "model": "warhost:item/legacy/vehicle_armor_armor_stone_item"
+        },
+        "variant=armor_iron": {
+            "model": "warhost:item/legacy/vehicle_armor_armor_iron_item"
+        },
+        "variant=armor_obsidian": {
+            "model": "warhost:item/legacy/vehicle_armor_armor_obsidian_item"
+        }
+    }
+}

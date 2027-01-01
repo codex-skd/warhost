@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "size=small": {"model": "warhost:block/automation_drawn"},
+    "size=medium": {"model": "warhost:block/automation_drawn"},
+    "size=large": {"model": "warhost:block/automation_drawn"}
+  }
+}

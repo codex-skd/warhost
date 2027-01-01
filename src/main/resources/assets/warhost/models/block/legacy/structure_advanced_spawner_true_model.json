@@ -1,0 +1,7 @@
+{
+    "parent": "minecraft:block/cube_all",
+    "textures": {
+        "particle": "warhost:blocks/structure/advanced_spawner",
+        "all": "warhost:blocks/structure/advanced_spawner2"
+    }
+}

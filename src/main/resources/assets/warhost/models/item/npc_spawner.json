@@ -1,0 +1,118 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "warhost:items/npc/spawner_base",
+    "layer1": "warhost:items/npc/spawner_overlay_bottom",
+    "layer2": "warhost:items/npc/spawner_overlay_top"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "warhost:item/legacy/npc_npc_spawner_archer_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2
+      },
+      "model": "warhost:item/legacy/npc_npc_spawner_bard_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3
+      },
+      "model": "warhost:item/legacy/npc_npc_spawner_civilian_female_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4
+      },
+      "model": "warhost:item/legacy/npc_npc_spawner_civilian_male_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5
+      },
+      "model": "warhost:item/legacy/npc_npc_spawner_commander_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6
+      },
+      "model": "warhost:item/legacy/npc_npc_spawner_courier_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7
+      },
+      "model": "warhost:item/legacy/npc_npc_spawner_craftsman_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8
+      },
+      "model": "warhost:item/legacy/npc_npc_spawner_engineer_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9
+      },
+      "model": "warhost:item/legacy/npc_npc_spawner_farmer_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10
+      },
+      "model": "warhost:item/legacy/npc_npc_spawner_lumberjack_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11
+      },
+      "model": "warhost:item/legacy/npc_npc_spawner_medic_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12
+      },
+      "model": "warhost:item/legacy/npc_npc_spawner_miner_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13
+      },
+      "model": "warhost:item/legacy/npc_npc_spawner_priest_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14
+      },
+      "model": "warhost:item/legacy/npc_npc_spawner_researcher_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15
+      },
+      "model": "warhost:item/legacy/npc_npc_spawner_siege_engineer_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 16
+      },
+      "model": "warhost:item/legacy/npc_npc_spawner_soldier_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 17
+      },
+      "model": "warhost:item/legacy/npc_npc_spawner_spellcaster_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 18
+      },
+      "model": "warhost:item/legacy/npc_npc_spawner_trader_item"
+    }
+  ]
+}

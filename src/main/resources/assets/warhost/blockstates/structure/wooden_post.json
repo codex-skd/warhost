@@ -1,0 +1,64 @@
+{
+    "variants": {
+        "facing=north,visible=true,part=top": {
+            "model": "warhost:block/structure/wooden_post_top",
+            "y": 180
+        },
+        "facing=north,visible=true,part=bottom": {
+            "model": "warhost:block/structure/wooden_post_bottom",
+            "y": 180
+        },
+        "facing=north,visible=false,part=top": {
+            "model": "warhost:block/structure/wooden_post_top",
+            "y": 180
+        },
+        "facing=north,visible=false,part=bottom": {
+            "model": "warhost:block/structure/wooden_post_bottom",
+            "y": 180
+        },
+        "facing=south,visible=true,part=top": {
+            "model": "warhost:block/structure/wooden_post_top"
+        },
+        "facing=south,visible=true,part=bottom": {
+            "model": "warhost:block/structure/wooden_post_bottom"
+        },
+        "facing=south,visible=false,part=top": {
+            "model": "warhost:block/structure/wooden_post_top"
+        },
+        "facing=south,visible=false,part=bottom": {
+            "model": "warhost:block/structure/wooden_post_bottom"
+        },
+        "facing=east,visible=true,part=top": {
+            "model": "warhost:block/structure/wooden_post_top",
+            "y": 270
+        },
+        "facing=east,visible=true,part=bottom": {
+            "model": "warhost:block/structure/wooden_post_bottom",
+            "y": 270
+        },
+        "facing=east,visible=false,part=top": {
+            "model": "warhost:block/structure/wooden_post_top",
+            "y": 270
+        },
+        "facing=east,visible=false,part=bottom": {
+            "model": "warhost:block/structure/wooden_post_bottom",
+            "y": 270
+        },
+        "facing=west,visible=true,part=top": {
+            "model": "warhost:block/structure/wooden_post_top",
+            "y": 90
+        },
+        "facing=west,visible=true,part=bottom": {
+            "model": "warhost:block/structure/wooden_post_bottom",
+            "y": 90
+        },
+        "facing=west,visible=false,part=top": {
+            "model": "warhost:block/structure/wooden_post_top",
+            "y": 90
+        },
+        "facing=west,visible=false,part=bottom": {
+            "model": "warhost:block/structure/wooden_post_bottom",
+            "y": 90
+        }
+    }
+}

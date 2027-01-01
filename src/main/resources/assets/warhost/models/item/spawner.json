@@ -1,0 +1,629 @@
+{
+  "parent": "warhost:item/legacy/vehicle_spawner_catapult_stand_0_item",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_catapult_stand_1_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_catapult_stand_2_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_catapult_stand_3_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_catapult_stand_4_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_catapult_stand_turret_0_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_catapult_stand_turret_1_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_catapult_stand_turret_2_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_catapult_stand_turret_3_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_catapult_stand_turret_4_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_catapult_mobile_0_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_catapult_mobile_1_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_catapult_mobile_2_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_catapult_mobile_3_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_catapult_mobile_4_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_catapult_mobile_turret_0_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 16
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_catapult_mobile_turret_1_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 17
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_catapult_mobile_turret_2_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 18
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_catapult_mobile_turret_3_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 19
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_catapult_mobile_turret_4_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 20
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_ballista_stand_0_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 21
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_ballista_stand_1_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 22
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_ballista_stand_2_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 23
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_ballista_stand_3_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 24
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_ballista_stand_4_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 25
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_ballista_stand_turret_0_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 26
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_ballista_stand_turret_1_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 27
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_ballista_stand_turret_2_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 28
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_ballista_stand_turret_3_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 29
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_ballista_stand_turret_4_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 30
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_ballista_mobile_0_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 31
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_ballista_mobile_1_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 32
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_ballista_mobile_2_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 33
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_ballista_mobile_3_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 34
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_ballista_mobile_4_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 35
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_ballista_mobile_turret_0_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 36
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_ballista_mobile_turret_1_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 37
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_ballista_mobile_turret_2_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 38
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_ballista_mobile_turret_3_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 39
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_ballista_mobile_turret_4_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 40
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_battering_ram_0_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 41
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_battering_ram_1_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 42
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_battering_ram_2_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 43
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_battering_ram_3_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 44
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_battering_ram_4_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 45
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_cannon_stand_0_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 46
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_cannon_stand_1_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 47
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_cannon_stand_2_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 48
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_cannon_stand_3_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 49
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_cannon_stand_4_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 50
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_cannon_stand_turret_0_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 51
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_cannon_stand_turret_1_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 52
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_cannon_stand_turret_2_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 53
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_cannon_stand_turret_3_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 54
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_cannon_stand_turret_4_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 55
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_cannon_mobile_0_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 56
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_cannon_mobile_1_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 57
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_cannon_mobile_2_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 58
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_cannon_mobile_3_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 59
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_cannon_mobile_4_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 60
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_hwacha_0_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 61
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_hwacha_1_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 62
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_hwacha_2_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 63
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_hwacha_3_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 64
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_hwacha_4_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 65
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_trebuchet_stand_0_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 66
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_trebuchet_stand_1_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 67
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_trebuchet_stand_2_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 68
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_trebuchet_stand_3_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 69
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_trebuchet_stand_4_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 70
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_trebuchet_stand_turret_0_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 71
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_trebuchet_stand_turret_1_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 72
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_trebuchet_stand_turret_2_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 73
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_trebuchet_stand_turret_3_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 74
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_trebuchet_stand_turret_4_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 75
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_trebuchet_mobile_0_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 76
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_trebuchet_mobile_1_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 77
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_trebuchet_mobile_2_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 78
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_trebuchet_mobile_3_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 79
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_trebuchet_mobile_4_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 80
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_trebuchet_giant_0_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 81
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_trebuchet_giant_1_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 82
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_trebuchet_giant_2_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 83
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_trebuchet_giant_3_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 84
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_trebuchet_giant_4_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 85
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_chest_cart_0_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 86
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_chest_cart_1_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 87
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_chest_cart_2_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 88
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_chest_cart_3_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 89
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_chest_cart_4_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 90
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_boat_ballista_0_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 91
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_boat_ballista_1_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 92
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_boat_ballista_2_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 93
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_boat_ballista_3_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 94
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_boat_ballista_4_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 95
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_boat_catapult_0_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 96
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_boat_catapult_1_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 97
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_boat_catapult_2_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 98
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_boat_catapult_3_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 99
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_boat_catapult_4_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 100
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_boat_transport_0_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 101
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_boat_transport_1_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 102
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_boat_transport_2_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 103
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_boat_transport_3_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 104
+      },
+      "model": "warhost:item/legacy/vehicle_spawner_boat_transport_4_item"
+    }
+  ]
+}

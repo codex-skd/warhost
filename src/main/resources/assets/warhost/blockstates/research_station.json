@@ -1,0 +1,10 @@
+{
+    "variants": {
+        "has_book=false": {
+            "model": "warhost:block/core/research_station"
+        },
+        "has_book=true": {
+            "model": "warhost:block/core/research_station_has_book"
+        }
+    }
+}

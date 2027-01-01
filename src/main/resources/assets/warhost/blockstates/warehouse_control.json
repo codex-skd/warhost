@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=north,active=false": {"model": "warhost:block/legacy/automation_warehouse_control_north_false_model"},
+    "facing=east,active=false": {"model": "warhost:block/legacy/automation_warehouse_control_east_false_model"},
+    "facing=south,active=false": {"model": "warhost:block/legacy/automation_warehouse_control_south_false_model"},
+    "facing=west,active=false": {"model": "warhost:block/legacy/automation_warehouse_control_west_false_model"},
+    "facing=north,active=true": {"model": "warhost:block/legacy/automation_warehouse_control_north_true_model"},
+    "facing=east,active=true": {"model": "warhost:block/legacy/automation_warehouse_control_east_true_model"},
+    "facing=south,active=true": {"model": "warhost:block/legacy/automation_warehouse_control_south_true_model"},
+    "facing=west,active=true": {"model": "warhost:block/legacy/automation_warehouse_control_west_true_model"}
+  }
+}

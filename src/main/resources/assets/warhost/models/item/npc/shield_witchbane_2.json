@@ -1,0 +1,14 @@
+{
+    "parent": "warhost:item/npc/wooden_shield",
+    "textures": {
+        "0": "warhost:items/npc/shield_witchbane_2"
+    },
+    "overrides": [
+        {
+            "predicate": {
+                "blocking": 1.0
+            },
+            "model": "warhost:item/npc/shield_witchbane_2_blocking"
+        }
+    ]
+}

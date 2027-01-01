@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "": {
+            "model": "warhost:block/legacy/automation_warehouse_interface_model"
+        }
+    }
+}

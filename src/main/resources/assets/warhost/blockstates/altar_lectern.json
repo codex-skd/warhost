@@ -1,0 +1,19 @@
+{
+    "variants": {
+        "facing=north": {
+            "model": "warhost:block/structure/altar_lectern"
+        },
+        "facing=south": {
+            "model": "warhost:block/structure/altar_lectern",
+            "y": 180
+        },
+        "facing=east": {
+            "model": "warhost:block/structure/altar_lectern",
+            "y": 90
+        },
+        "facing=west": {
+            "model": "warhost:block/structure/altar_lectern",
+            "y": 270
+        }
+    }
+}

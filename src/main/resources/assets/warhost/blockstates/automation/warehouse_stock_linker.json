@@ -1,0 +1,34 @@
+{
+    "variants": {
+        "lit=true,facing=north": {
+            "model": "warhost:block/legacy/automation_warehouse_stock_linker_true_north_model"
+        },
+        "lit=true,facing=south": {
+            "model": "warhost:block/legacy/automation_warehouse_stock_linker_true_south_model",
+            "y": 180
+        },
+        "lit=true,facing=west": {
+            "model": "warhost:block/legacy/automation_warehouse_stock_linker_true_west_model",
+            "y": 270
+        },
+        "lit=true,facing=east": {
+            "model": "warhost:block/legacy/automation_warehouse_stock_linker_true_east_model",
+            "y": 90
+        },
+        "lit=false,facing=north": {
+            "model": "warhost:block/legacy/automation_warehouse_stock_linker_false_north_model"
+        },
+        "lit=false,facing=south": {
+            "model": "warhost:block/legacy/automation_warehouse_stock_linker_false_south_model",
+            "y": 180
+        },
+        "lit=false,facing=west": {
+            "model": "warhost:block/legacy/automation_warehouse_stock_linker_false_west_model",
+            "y": 270
+        },
+        "lit=false,facing=east": {
+            "model": "warhost:block/legacy/automation_warehouse_stock_linker_false_east_model",
+            "y": 90
+        }
+    }
+}

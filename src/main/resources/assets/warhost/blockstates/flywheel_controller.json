@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "facing=down": {"model": "warhost:block/automation_drawn", "x": 90},
+    "facing=up": {"model": "warhost:block/automation_drawn", "x": 270},
+    "facing=north": {"model": "warhost:block/automation_drawn"},
+    "facing=south": {"model": "warhost:block/automation_drawn", "y": 180},
+    "facing=west": {"model": "warhost:block/automation_drawn", "y": 270},
+    "facing=east": {"model": "warhost:block/automation_drawn", "y": 90}
+  }
+}

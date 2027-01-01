@@ -1,0 +1,19 @@
+{
+    "variants": {
+        "facing=north": {
+            "model": "warhost:block/structure/goblin_totem_2_lit"
+        },
+        "facing=south": {
+            "model": "warhost:block/structure/goblin_totem_2_lit",
+            "y": 180
+        },
+        "facing=east": {
+            "model": "warhost:block/structure/goblin_totem_2_lit",
+            "y": 90
+        },
+        "facing=west": {
+            "model": "warhost:block/structure/goblin_totem_2_lit",
+            "y": 270
+        }
+    }
+}

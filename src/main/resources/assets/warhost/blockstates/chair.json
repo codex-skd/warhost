@@ -1,0 +1,184 @@
+{
+    "variants": {
+        "facing=north,half=lower,variant=oak": {
+            "model": "warhost:block/chair_oak_lower"
+        },
+        "facing=east,half=lower,variant=oak": {
+            "model": "warhost:block/chair_oak_lower",
+            "y": 90
+        },
+        "facing=south,half=lower,variant=oak": {
+            "model": "warhost:block/chair_oak_lower",
+            "y": 180
+        },
+        "facing=west,half=lower,variant=oak": {
+            "model": "warhost:block/chair_oak_lower",
+            "y": 270
+        },
+        "facing=north,half=upper,variant=oak": {
+            "model": "warhost:block/chair_oak_upper"
+        },
+        "facing=east,half=upper,variant=oak": {
+            "model": "warhost:block/chair_oak_upper",
+            "y": 90
+        },
+        "facing=south,half=upper,variant=oak": {
+            "model": "warhost:block/chair_oak_upper",
+            "y": 180
+        },
+        "facing=west,half=upper,variant=oak": {
+            "model": "warhost:block/chair_oak_upper",
+            "y": 270
+        },
+        "facing=north,half=lower,variant=spruce": {
+            "model": "warhost:block/chair_spruce_lower"
+        },
+        "facing=east,half=lower,variant=spruce": {
+            "model": "warhost:block/chair_spruce_lower",
+            "y": 90
+        },
+        "facing=south,half=lower,variant=spruce": {
+            "model": "warhost:block/chair_spruce_lower",
+            "y": 180
+        },
+        "facing=west,half=lower,variant=spruce": {
+            "model": "warhost:block/chair_spruce_lower",
+            "y": 270
+        },
+        "facing=north,half=upper,variant=spruce": {
+            "model": "warhost:block/chair_spruce_upper"
+        },
+        "facing=east,half=upper,variant=spruce": {
+            "model": "warhost:block/chair_spruce_upper",
+            "y": 90
+        },
+        "facing=south,half=upper,variant=spruce": {
+            "model": "warhost:block/chair_spruce_upper",
+            "y": 180
+        },
+        "facing=west,half=upper,variant=spruce": {
+            "model": "warhost:block/chair_spruce_upper",
+            "y": 270
+        },
+        "facing=north,half=lower,variant=birch": {
+            "model": "warhost:block/chair_birch_lower"
+        },
+        "facing=east,half=lower,variant=birch": {
+            "model": "warhost:block/chair_birch_lower",
+            "y": 90
+        },
+        "facing=south,half=lower,variant=birch": {
+            "model": "warhost:block/chair_birch_lower",
+            "y": 180
+        },
+        "facing=west,half=lower,variant=birch": {
+            "model": "warhost:block/chair_birch_lower",
+            "y": 270
+        },
+        "facing=north,half=upper,variant=birch": {
+            "model": "warhost:block/chair_birch_upper"
+        },
+        "facing=east,half=upper,variant=birch": {
+            "model": "warhost:block/chair_birch_upper",
+            "y": 90
+        },
+        "facing=south,half=upper,variant=birch": {
+            "model": "warhost:block/chair_birch_upper",
+            "y": 180
+        },
+        "facing=west,half=upper,variant=birch": {
+            "model": "warhost:block/chair_birch_upper",
+            "y": 270
+        },
+        "facing=north,half=lower,variant=acacia": {
+            "model": "warhost:block/chair_acacia_lower"
+        },
+        "facing=east,half=lower,variant=acacia": {
+            "model": "warhost:block/chair_acacia_lower",
+            "y": 90
+        },
+        "facing=south,half=lower,variant=acacia": {
+            "model": "warhost:block/chair_acacia_lower",
+            "y": 180
+        },
+        "facing=west,half=lower,variant=acacia": {
+            "model": "warhost:block/chair_acacia_lower",
+            "y": 270
+        },
+        "facing=north,half=upper,variant=acacia": {
+            "model": "warhost:block/chair_acacia_upper"
+        },
+        "facing=east,half=upper,variant=acacia": {
+            "model": "warhost:block/chair_acacia_upper",
+            "y": 90
+        },
+        "facing=south,half=upper,variant=acacia": {
+            "model": "warhost:block/chair_acacia_upper",
+            "y": 180
+        },
+        "facing=west,half=upper,variant=acacia": {
+            "model": "warhost:block/chair_acacia_upper",
+            "y": 270
+        },
+        "facing=north,half=lower,variant=dark_oak": {
+            "model": "warhost:block/chair_dark_oak_lower"
+        },
+        "facing=east,half=lower,variant=dark_oak": {
+            "model": "warhost:block/chair_dark_oak_lower",
+            "y": 90
+        },
+        "facing=south,half=lower,variant=dark_oak": {
+            "model": "warhost:block/chair_dark_oak_lower",
+            "y": 180
+        },
+        "facing=west,half=lower,variant=dark_oak": {
+            "model": "warhost:block/chair_dark_oak_lower",
+            "y": 270
+        },
+        "facing=north,half=upper,variant=dark_oak": {
+            "model": "warhost:block/chair_dark_oak_upper"
+        },
+        "facing=east,half=upper,variant=dark_oak": {
+            "model": "warhost:block/chair_dark_oak_upper",
+            "y": 90
+        },
+        "facing=south,half=upper,variant=dark_oak": {
+            "model": "warhost:block/chair_dark_oak_upper",
+            "y": 180
+        },
+        "facing=west,half=upper,variant=dark_oak": {
+            "model": "warhost:block/chair_dark_oak_upper",
+            "y": 270
+        },
+        "facing=north,half=lower,variant=jungle": {
+            "model": "warhost:block/chair_birch_lower"
+        },
+        "facing=north,half=upper,variant=jungle": {
+            "model": "warhost:block/chair_birch_upper"
+        },
+        "facing=east,half=lower,variant=jungle": {
+            "model": "warhost:block/chair_birch_lower",
+            "y": 90
+        },
+        "facing=east,half=upper,variant=jungle": {
+            "model": "warhost:block/chair_birch_upper",
+            "y": 90
+        },
+        "facing=south,half=lower,variant=jungle": {
+            "model": "warhost:block/chair_birch_lower",
+            "y": 180
+        },
+        "facing=south,half=upper,variant=jungle": {
+            "model": "warhost:block/chair_birch_upper",
+            "y": 180
+        },
+        "facing=west,half=lower,variant=jungle": {
+            "model": "warhost:block/chair_birch_lower",
+            "y": 270
+        },
+        "facing=west,half=upper,variant=jungle": {
+            "model": "warhost:block/chair_birch_upper",
+            "y": 270
+        }
+    }
+}

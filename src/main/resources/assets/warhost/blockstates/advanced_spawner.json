@@ -1,0 +1,10 @@
+{
+    "variants": {
+        "transparent=true": {
+            "model": "warhost:block/structure/advanced_spawner_transparent"
+        },
+        "transparent=false": {
+            "model": "warhost:block/structure/advanced_spawner"
+        }
+    }
+}

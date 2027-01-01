@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "warhost:block/automation/mechanical_worker_bottom",
+    "up": "warhost:block/automation/mechanical_worker_top",
+    "north": "warhost:block/automation/mechanical_worker_sides",
+    "south": "warhost:block/automation/mechanical_worker_sides",
+    "east": "warhost:block/automation/mechanical_worker_sides",
+    "west": "warhost:block/automation/mechanical_worker_sides",
+    "particle": "warhost:block/automation/mechanical_worker_sides"
+  }
+}

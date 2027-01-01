@@ -1,0 +1,6 @@
+{
+    "parent": "warhost:item/npc/wooden_spear",
+    "textures": {
+        "0": "warhost:items/npc/golden_spear"
+    }
+}
