@@ -1,0 +1,157 @@
+{
+    "variants": {
+        "variant=ammo_ball_shot": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_ball_shot_item"
+        },
+        "variant=ammo_iron_ball_shot": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_iron_ball_shot_item"
+        },
+        "variant=ammo_stone_shot_10": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_stone_shot_10_item"
+        },
+        "variant=ammo_stone_shot_15": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_stone_shot_15_item"
+        },
+        "variant=ammo_stone_shot_30": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_stone_shot_30_item"
+        },
+        "variant=ammo_stone_shot_45": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_stone_shot_45_item"
+        },
+        "variant=ammo_flame_shot_10": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_flame_shot_10_item"
+        },
+        "variant=ammo_flame_shot_15": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_flame_shot_15_item"
+        },
+        "variant=ammo_flame_shot_30": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_flame_shot_30_item"
+        },
+        "variant=ammo_flame_shot_45": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_flame_shot_45_item"
+        },
+        "variant=ammo_explosive_shot_10": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_explosive_shot_10_item"
+        },
+        "variant=ammo_explosive_shot_15": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_explosive_shot_15_item"
+        },
+        "variant=ammo_explosive_shot_30": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_explosive_shot_30_item"
+        },
+        "variant=ammo_explosive_shot_45": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_explosive_shot_45_item"
+        },
+        "variant=ammo_explosive_shot_10_big": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_explosive_shot_10_big_item"
+        },
+        "variant=ammo_explosive_shot_15_big": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_explosive_shot_15_big_item"
+        },
+        "variant=ammo_explosive_shot_30_big": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_explosive_shot_30_big_item"
+        },
+        "variant=ammo_explosive_shot_45_big": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_explosive_shot_45_big_item"
+        },
+        "variant=ammo_napalm_shot_10": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_napalm_shot_10_item"
+        },
+        "variant=ammo_napalm_shot_15": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_napalm_shot_15_item"
+        },
+        "variant=ammo_napalm_shot_30": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_napalm_shot_30_item"
+        },
+        "variant=ammo_napalm_shot_45": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_napalm_shot_45_item"
+        },
+        "variant=ammo_cluster_shot_10": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_cluster_shot_10_item"
+        },
+        "variant=ammo_cluster_shot_15": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_cluster_shot_15_item"
+        },
+        "variant=ammo_cluster_shot_30": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_cluster_shot_30_item"
+        },
+        "variant=ammo_cluster_shot_45": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_cluster_shot_45_item"
+        },
+        "variant=ammo_pebble_shot_10": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_pebble_shot_10_item"
+        },
+        "variant=ammo_pebble_shot_15": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_pebble_shot_15_item"
+        },
+        "variant=ammo_pebble_shot_30": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_pebble_shot_30_item"
+        },
+        "variant=ammo_pebble_shot_45": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_pebble_shot_45_item"
+        },
+        "variant=ammo_iron_shot_5": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_iron_shot_5_item"
+        },
+        "variant=ammo_iron_shot_10": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_iron_shot_10_item"
+        },
+        "variant=ammo_iron_shot_15": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_iron_shot_15_item"
+        },
+        "variant=ammo_iron_shot_25": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_iron_shot_25_item"
+        },
+        "variant=ammo_canister_shot_5": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_canister_shot_5_item"
+        },
+        "variant=ammo_canister_shot_10": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_canister_shot_10_item"
+        },
+        "variant=ammo_canister_shot_15": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_canister_shot_15_item"
+        },
+        "variant=ammo_canister_shot_25": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_canister_shot_25_item"
+        },
+        "variant=ammo_grape_shot_5": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_grape_shot_5_item"
+        },
+        "variant=ammo_grape_shot_10": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_grape_shot_10_item"
+        },
+        "variant=ammo_grape_shot_15": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_grape_shot_15_item"
+        },
+        "variant=ammo_grape_shot_25": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_grape_shot_25_item"
+        },
+        "variant=ammo_arrow": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_arrow_item"
+        },
+        "variant=ammo_ballista_bolt": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_ballista_bolt_item"
+        },
+        "variant=ammo_ballista_bolt_flame": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_ballista_bolt_flame_item"
+        },
+        "variant=ammo_ballista_bolt_explosive": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_ballista_bolt_explosive_item"
+        },
+        "variant=ammo_ballista_bolt_iron": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_ballista_bolt_iron_item"
+        },
+        "variant=ammo_hwacha_rocket": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_hwacha_rocket_item"
+        },
+        "variant=ammo_hwacha_rocket_flame": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_hwacha_rocket_flame_item"
+        },
+        "variant=ammo_hwacha_rocket_explosive": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_hwacha_rocket_explosive_item"
+        },
+        "variant=ammo_hwacha_rocket_airburst": {
+            "model": "warhost:item/legacy/vehicle_ammo_ammo_hwacha_rocket_airburst_item"
+        }
+    }
+}

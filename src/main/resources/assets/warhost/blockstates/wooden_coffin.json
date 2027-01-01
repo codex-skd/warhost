@@ -1,0 +1,40 @@
+{
+  "variants": {
+    "invisible=false,variant=oak": {
+      "model": "warhost:block/structure/wooden_coffin_oak"
+    },
+    "invisible=false,variant=birch": {
+      "model": "warhost:block/structure/wooden_coffin_birch"
+    },
+    "invisible=false,variant=spruce": {
+      "model": "warhost:block/structure/wooden_coffin_spruce"
+    },
+    "invisible=false,variant=jungle": {
+      "model": "warhost:block/structure/wooden_coffin_jungle"
+    },
+    "invisible=false,variant=dark_oak": {
+      "model": "warhost:block/structure/wooden_coffin_dark_oak"
+    },
+    "invisible=false,variant=acacia": {
+      "model": "warhost:block/structure/wooden_coffin_acacia"
+    },
+    "invisible=true,variant=oak": {
+      "model": "warhost:block/structure/wooden_coffin_oak"
+    },
+    "invisible=true,variant=birch": {
+      "model": "warhost:block/structure/wooden_coffin_birch"
+    },
+    "invisible=true,variant=spruce": {
+      "model": "warhost:block/structure/wooden_coffin_spruce"
+    },
+    "invisible=true,variant=jungle": {
+      "model": "warhost:block/structure/wooden_coffin_jungle"
+    },
+    "invisible=true,variant=dark_oak": {
+      "model": "warhost:block/structure/wooden_coffin_dark_oak"
+    },
+    "invisible=true,variant=acacia": {
+      "model": "warhost:block/structure/wooden_coffin_acacia"
+    }
+  }
+}

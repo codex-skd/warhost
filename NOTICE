@@ -1,0 +1,51 @@
+Warhost
+=======
+
+Warhost is a derivative work (port) of Ancient Warfare 2 for Minecraft 1.12.2.
+Licensed under the GNU General Public License v3.0 or later (see LICENSE).
+
+Original work
+-------------
+Ancient Warfare 2 - Copyright 2012-2015 John Cummens (Shadowmage, Shadowmage4513)
+Ancient Warfare 2 rewrite and maintenance - P3pp3rF1y
+Original repository: https://github.com/P3pp3rF1y/AncientWarfare2
+
+Third-party code retained from the original
+-------------------------------------------
+- DualBoundingBox and RotateBoundingBox - Copyright 2015 Olivier Sylvain (GotoLink)
+
+Assets retained from the original
+---------------------------------
+The structure templates, skins, textures, models and sounds of Ancient Warfare 2 are included as found in its
+public repository, which is distributed under the GNU General Public License v3.0. Some were converted or
+modified for this port. Credit for them belongs to their authors:
+
+- Structure template pack "MohawkyPack": Mohawky, TheOddlySeagull, Gungnir343, Weserts555, Dan, Faenum,
+  Silentine, MCSchematics and other builders. The author stored in each template is kept.
+- Skin pack, textures, models and sounds: the Ancient Warfare 2 authors and contributors. The individual
+  authorship of these files is not fully documented upstream.
+
+Assets replaced in this port
+----------------------------
+These files no longer come from Ancient Warfare 2. They were made for Warhost by Stalking Dragons:
+
+- Stand ballista, mobile ballista and boat ballista: models, tier textures and item icons.
+- Catapults, trebuchets, cannons, battering ram, chest cart, hwacha, catapult boat and transport boat: models,
+  tier textures and item icons.
+- Shot, bolt and arrow projectiles: models and textures.
+- Automation blocks (work sites, warehouse, crafting tables, mailbox, mechanical worker, chunk loaders): block textures.
+- Torque machines (shafts, junctions, distributors, flywheels, hand crank, Stirling engine, waterwheel, windmill): models,
+  textures and item icons.
+- Structure blocks (altars, braziers, seats, thrones, coins, baskets, urn, drafting station, stake, post, gibbet, cage, rack,
+  totems, idols, gravestones, coffins, advanced spawner, builder, scanner), gates and faction banners: models, textures and
+  item icons of the gates, coffins, stake, post, gibbet, cage and rack.
+- All the remaining item icons, including ammunition; shields, cleavers and scythes: models and textures.
+- NPC task signs and the default NPC skin (the skin pack is still the original one).
+- Halberds, lances, spears, giant club and buffalo shield: models and textures.
+- Engineering station, research station and town hall: models and textures.
+- Interface: windows, widgets and manual book textures.
+
+No separate written permission from the individual authors is on file. If you are the author of any of these
+files and want a credit corrected or a file removed, please contact Stalking Dragons.
+
+Nothing from Electroblob's Wizardry, Dungeon Tactics or ZAWA is, or will be, included.

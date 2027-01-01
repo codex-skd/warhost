@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=north,active=false": {"model": "warhost:block/automation/auto_crafting"},
+    "facing=east,active=false": {"model": "warhost:block/automation/auto_crafting", "y": 90},
+    "facing=south,active=false": {"model": "warhost:block/automation/auto_crafting", "y": 180},
+    "facing=west,active=false": {"model": "warhost:block/automation/auto_crafting", "y": 270},
+    "facing=north,active=true": {"model": "warhost:block/automation/auto_crafting"},
+    "facing=east,active=true": {"model": "warhost:block/automation/auto_crafting", "y": 90},
+    "facing=south,active=true": {"model": "warhost:block/automation/auto_crafting", "y": 180},
+    "facing=west,active=true": {"model": "warhost:block/automation/auto_crafting", "y": 270}
+  }
+}

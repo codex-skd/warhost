@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "warhost:gate_proxy",
+      "required": false
+    }
+  ]
+}

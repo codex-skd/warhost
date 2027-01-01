@@ -1,0 +1,25 @@
+{
+    "variants": {
+        "variant=gate_iron_basic": {
+            "model": "warhost:item/legacy/structure_gate_spawner_gate_iron_basic_item"
+        },
+        "variant=gate_iron_double": {
+            "model": "warhost:item/legacy/structure_gate_spawner_gate_iron_double_item"
+        },
+        "variant=gate_iron_single": {
+            "model": "warhost:item/legacy/structure_gate_spawner_gate_iron_single_item"
+        },
+        "variant=gate_wood_basic": {
+            "model": "warhost:item/legacy/structure_gate_spawner_gate_wood_basic_item"
+        },
+        "variant=gate_wood_double": {
+            "model": "warhost:item/legacy/structure_gate_spawner_gate_wood_double_item"
+        },
+        "variant=gate_wood_rotating": {
+            "model": "warhost:item/legacy/structure_gate_spawner_gate_wood_rotating_item"
+        },
+        "variant=gate_wood_single": {
+            "model": "warhost:item/legacy/structure_gate_spawner_gate_wood_single_item"
+        }
+    }
+}

@@ -1,0 +1,6 @@
+{
+    "parent": "warhost:block/structure/table_top",
+    "textures": {
+        "0": "minecraft:block/oak_planks"
+    }
+}

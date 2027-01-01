@@ -1,0 +1,25 @@
+{
+    "variants": {
+        "facing=north": {
+            "model": "warhost:block/structure/structure_scanner_block"
+        },
+        "facing=south": {
+            "model": "warhost:block/structure/structure_scanner_block",
+            "y": 180
+        },
+        "facing=east": {
+            "model": "warhost:block/structure/structure_scanner_block",
+            "y": 90
+        },
+        "facing=west": {
+            "model": "warhost:block/structure/structure_scanner_block",
+            "y": 270
+        },
+        "facing=up": {
+            "model": "warhost:block/structure/structure_scanner_block_up"
+        },
+        "facing=down": {
+            "model": "warhost:block/structure/structure_scanner_block_down"
+        }
+    }
+}

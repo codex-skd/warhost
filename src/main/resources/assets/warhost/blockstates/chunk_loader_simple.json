@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": {"model": "warhost:block/legacy/automation_chunk_loader_simple_model"}
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "warhost:town_hall"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "warhost:blocks/town_hall"
+}

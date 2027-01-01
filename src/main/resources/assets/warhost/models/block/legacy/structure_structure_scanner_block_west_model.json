@@ -1,0 +1,12 @@
+{
+    "parent": "minecraft:block/cube",
+    "textures": {
+        "particle": "warhost:blocks/structure/scanner_front",
+        "down": "warhost:blocks/structure/scanner_top",
+        "up": "warhost:blocks/structure/scanner_top",
+        "north": "warhost:blocks/structure/scanner_front",
+        "west": "warhost:blocks/structure/scanner_right",
+        "south": "warhost:blocks/structure/scanner_rear",
+        "east": "warhost:blocks/structure/scanner_left"
+    }
+}

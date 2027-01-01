@@ -1,0 +1,58 @@
+{
+    "variants": {
+        "variant=siege_engineer": {
+            "model": "warhost:item/legacy/npc_npc_spawner_siege_engineer_item"
+        },
+        "variant=archer": {
+            "model": "warhost:item/legacy/npc_npc_spawner_archer_item"
+        },
+        "variant=bard": {
+            "model": "warhost:item/legacy/npc_npc_spawner_bard_item"
+        },
+        "variant=commander": {
+            "model": "warhost:item/legacy/npc_npc_spawner_commander_item"
+        },
+        "variant=courier": {
+            "model": "warhost:item/legacy/npc_npc_spawner_courier_item"
+        },
+        "variant=craftsman": {
+            "model": "warhost:item/legacy/npc_npc_spawner_craftsman_item"
+        },
+        "variant=engineer": {
+            "model": "warhost:item/legacy/npc_npc_spawner_engineer_item"
+        },
+        "variant=farmer": {
+            "model": "warhost:item/legacy/npc_npc_spawner_farmer_item"
+        },
+        "variant=lumberjack": {
+            "model": "warhost:item/legacy/npc_npc_spawner_lumberjack_item"
+        },
+        "variant=medic": {
+            "model": "warhost:item/legacy/npc_npc_spawner_medic_item"
+        },
+        "variant=miner": {
+            "model": "warhost:item/legacy/npc_npc_spawner_miner_item"
+        },
+        "variant=priest": {
+            "model": "warhost:item/legacy/npc_npc_spawner_priest_item"
+        },
+        "variant=researcher": {
+            "model": "warhost:item/legacy/npc_npc_spawner_researcher_item"
+        },
+        "variant=trader": {
+            "model": "warhost:item/legacy/npc_npc_spawner_trader_item"
+        },
+        "variant=soldier": {
+            "model": "warhost:item/legacy/npc_npc_spawner_soldier_item"
+        },
+        "variant=civilian_female": {
+            "model": "warhost:item/legacy/npc_npc_spawner_civilian_female_item"
+        },
+        "variant=civilian_male": {
+            "model": "warhost:item/legacy/npc_npc_spawner_civilian_male_item"
+        },
+        "variant=spellcaster": {
+            "model": "warhost:item/legacy/npc_npc_spawner_spellcaster_item"
+        }
+    }
+}

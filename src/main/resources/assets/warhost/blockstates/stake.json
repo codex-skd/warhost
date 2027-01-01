@@ -1,0 +1,189 @@
+{
+    "multipart": [
+        {
+            "when": {
+                "facing": "north",
+                "visible": "true",
+                "part": "top"
+            },
+            "apply": {
+                "model": "warhost:block/structure/stake_top",
+                "y": 180
+            }
+        },
+        {
+            "when": {
+                "facing": "north",
+                "visible": "true",
+                "part": "bottom"
+            },
+            "apply": {
+                "model": "warhost:block/structure/stake_bottom",
+                "y": 180
+            }
+        },
+        {
+            "when": {
+                "facing": "north",
+                "visible": "false",
+                "part": "top"
+            },
+            "apply": {
+                "model": "warhost:block/structure/stake_top",
+                "y": 180
+            }
+        },
+        {
+            "when": {
+                "facing": "north",
+                "visible": "false",
+                "part": "bottom"
+            },
+            "apply": {
+                "model": "warhost:block/structure/stake_bottom",
+                "y": 180
+            }
+        },
+        {
+            "when": {
+                "facing": "south",
+                "visible": "true",
+                "part": "top"
+            },
+            "apply": {
+                "model": "warhost:block/structure/stake_top"
+            }
+        },
+        {
+            "when": {
+                "facing": "south",
+                "visible": "true",
+                "part": "bottom"
+            },
+            "apply": {
+                "model": "warhost:block/structure/stake_bottom"
+            }
+        },
+        {
+            "when": {
+                "facing": "south",
+                "visible": "false",
+                "part": "top"
+            },
+            "apply": {
+                "model": "warhost:block/structure/stake_top"
+            }
+        },
+        {
+            "when": {
+                "facing": "south",
+                "visible": "false",
+                "part": "bottom"
+            },
+            "apply": {
+                "model": "warhost:block/structure/stake_bottom"
+            }
+        },
+        {
+            "when": {
+                "facing": "east",
+                "visible": "true",
+                "part": "top"
+            },
+            "apply": {
+                "model": "warhost:block/structure/stake_top",
+                "y": 270
+            }
+        },
+        {
+            "when": {
+                "facing": "east",
+                "visible": "true",
+                "part": "bottom"
+            },
+            "apply": {
+                "model": "warhost:block/structure/stake_bottom",
+                "y": 270
+            }
+        },
+        {
+            "when": {
+                "facing": "east",
+                "visible": "false",
+                "part": "top"
+            },
+            "apply": {
+                "model": "warhost:block/structure/stake_top",
+                "y": 270
+            }
+        },
+        {
+            "when": {
+                "facing": "east",
+                "visible": "false",
+                "part": "bottom"
+            },
+            "apply": {
+                "model": "warhost:block/structure/stake_bottom",
+                "y": 270
+            }
+        },
+        {
+            "when": {
+                "facing": "west",
+                "visible": "true",
+                "part": "top"
+            },
+            "apply": {
+                "model": "warhost:block/structure/stake_top",
+                "y": 90
+            }
+        },
+        {
+            "when": {
+                "facing": "west",
+                "visible": "true",
+                "part": "bottom"
+            },
+            "apply": {
+                "model": "warhost:block/structure/stake_bottom",
+                "y": 90
+            }
+        },
+        {
+            "when": {
+                "facing": "west",
+                "visible": "false",
+                "part": "top"
+            },
+            "apply": {
+                "model": "warhost:block/structure/stake_top",
+                "y": 90
+            }
+        },
+        {
+            "when": {
+                "facing": "west",
+                "visible": "false",
+                "part": "bottom"
+            },
+            "apply": {
+                "model": "warhost:block/structure/stake_bottom",
+                "y": 90
+            }
+        },
+        {
+            "when": {
+                "on_fire": "true"
+            },
+            "apply": [
+                {
+                    "model": "minecraft:block/fire_floor0"
+                },
+                {
+                    "model": "minecraft:block/fire_floor1"
+                }
+            ]
+        }
+    ]
+}

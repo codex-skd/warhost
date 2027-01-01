@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "": {
+            "model": "warhost:block/npc/town_hall"
+        }
+    }
+}

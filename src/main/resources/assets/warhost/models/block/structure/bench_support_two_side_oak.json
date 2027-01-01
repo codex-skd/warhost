@@ -1,0 +1,7 @@
+{
+    "parent": "warhost:block/structure/bench_support_two_side",
+    "textures": {
+        "0": "minecraft:block/oak_planks",
+        "particle": "minecraft:block/oak_planks"
+    }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "name": "coins",
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "warhost:entities/archer",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "name": "skeleton_drops",
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "minecraft:entities/skeleton",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

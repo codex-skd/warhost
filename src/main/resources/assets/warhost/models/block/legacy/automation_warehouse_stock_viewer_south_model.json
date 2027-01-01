@@ -1,0 +1,7 @@
+{
+    "parent": "warhost:block/automation/sign",
+    "textures": {
+        "particle": "warhost:blocks/automation/warehouse_stock_viewer",
+        "texture": "warhost:blocks/automation/warehouse_stock_viewer"
+    }
+}

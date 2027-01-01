@@ -1,0 +1,6 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "warhost:items/vehicle/misc/vehicle_equipment_bay"
+    }
+}

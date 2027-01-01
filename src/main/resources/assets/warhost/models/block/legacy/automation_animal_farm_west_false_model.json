@@ -1,0 +1,12 @@
+{
+    "parent": "minecraft:block/cube",
+    "textures": {
+        "particle": "warhost:blocks/automation/animal_farm_front",
+        "down": "warhost:blocks/automation/animal_farm_bottom",
+        "up": "warhost:blocks/automation/animal_farm_top",
+        "north": "warhost:blocks/automation/animal_farm_front",
+        "east": "warhost:blocks/automation/animal_farm_right",
+        "south": "warhost:blocks/automation/animal_farm_rear_inactive",
+        "west": "warhost:blocks/automation/animal_farm_left"
+    }
+}

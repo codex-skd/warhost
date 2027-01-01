@@ -1,0 +1,4 @@
+{
+  "type": "warhost:order_copying",
+  "order": "warhost:work_order"
+}

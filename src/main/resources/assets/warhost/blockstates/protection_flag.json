@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "rotation=0": {
+      "model": "warhost:block/structure/protection_flag"
+    },
+    "rotation=1": {
+      "model": "warhost:block/structure/protection_flag"
+    },
+    "rotation=2": {
+      "model": "warhost:block/structure/protection_flag"
+    },
+    "rotation=3": {
+      "model": "warhost:block/structure/protection_flag"
+    },
+    "rotation=4": {
+      "model": "warhost:block/structure/protection_flag"
+    },
+    "rotation=5": {
+      "model": "warhost:block/structure/protection_flag"
+    },
+    "rotation=6": {
+      "model": "warhost:block/structure/protection_flag"
+    },
+    "rotation=7": {
+      "model": "warhost:block/structure/protection_flag"
+    },
+    "rotation=8": {
+      "model": "warhost:block/structure/protection_flag"
+    },
+    "rotation=9": {
+      "model": "warhost:block/structure/protection_flag"
+    },
+    "rotation=10": {
+      "model": "warhost:block/structure/protection_flag"
+    },
+    "rotation=11": {
+      "model": "warhost:block/structure/protection_flag"
+    },
+    "rotation=12": {
+      "model": "warhost:block/structure/protection_flag"
+    },
+    "rotation=13": {
+      "model": "warhost:block/structure/protection_flag"
+    },
+    "rotation=14": {
+      "model": "warhost:block/structure/protection_flag"
+    },
+    "rotation=15": {
+      "model": "warhost:block/structure/protection_flag"
+    }
+  }
+}

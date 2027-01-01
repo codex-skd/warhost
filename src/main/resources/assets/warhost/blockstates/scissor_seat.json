@@ -1,0 +1,19 @@
+{
+    "variants": {
+        "facing=north": {
+            "model": "warhost:block/structure/scissor_seat",
+            "y": 180
+        },
+        "facing=south": {
+            "model": "warhost:block/structure/scissor_seat"
+        },
+        "facing=east": {
+            "model": "warhost:block/structure/scissor_seat",
+            "y": 270
+        },
+        "facing=west": {
+            "model": "warhost:block/structure/scissor_seat",
+            "y": 90
+        }
+    }
+}

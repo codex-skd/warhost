@@ -1,0 +1,25 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.skd.warhost.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "LivingEntityMixin",
+    "PlayerMixin",
+    "PersistentEntitySectionManagerMixin",
+    "BlockStateBaseMixin",
+    "ChunkMapMixin",
+    "ResultSlotMixin",
+    "AbstractFurnaceBlockEntityMixin",
+    "ServerEntityMixin"
+  ],
+  "client": [
+    "client.KeyMappingMixin",
+    "client.LivingEntityRendererMixin",
+    "client.KeyboardHandlerMixin",
+    "client.MouseHandlerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

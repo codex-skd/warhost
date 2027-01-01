@@ -1,0 +1,7 @@
+{
+    "parent": "warhost:block/structure/advanced_spawner",
+    "textures": {
+        "particle": "warhost:blocks/structure/advanced_spawner",
+        "all": "warhost:blocks/structure/advanced_spawner"
+    }
+}

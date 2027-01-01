@@ -1,0 +1,12 @@
+{
+    "parent": "minecraft:block/cube",
+    "textures": {
+        "particle": "warhost:blocks/automation/tree_farm_front",
+        "down": "warhost:blocks/automation/tree_farm_bottom",
+        "up": "warhost:blocks/automation/tree_farm_top",
+        "north": "warhost:blocks/automation/tree_farm_front",
+        "east": "warhost:blocks/automation/tree_farm_right",
+        "south": "warhost:blocks/automation/tree_farm_rear_inactive",
+        "west": "warhost:blocks/automation/tree_farm_left"
+    }
+}

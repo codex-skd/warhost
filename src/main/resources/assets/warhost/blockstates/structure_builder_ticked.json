@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "": {
+            "model": "warhost:block/structure/structure_builder_ticked"
+        }
+    }
+}

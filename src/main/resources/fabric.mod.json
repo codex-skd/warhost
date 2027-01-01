@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "warhost",
+  "version": "${version}",
+  "name": "Warhost",
+  "description": "A Fabric 1.21.1 port and continuation of Ancient Warfare 2: factions, NPC armies, the AW structure template system, automation worksites and siege vehicles.",
+  "authors": [
+    "Stalking Dragons"
+  ],
+  "contributors": [
+    "Shadowmage (John Cummens), original Ancient Warfare 2 author",
+    "P3pp3rF1y",
+    "Ancient Warfare team"
+  ],
+  "license": "GPL-3.0-or-later",
+  "icon": "icon.png",
+  "environment": "*",
+  "mixins": [
+    "warhost.mixins.json"
+  ],
+  "accessWidener": "warhost.accesswidener",
+  "entrypoints": {
+    "main": [
+      "com.skd.warhost.Warhost"
+    ],
+    "client": [
+      "com.skd.warhost.client.WarhostClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "rustic_hearth": "*",
+    "steeped": "*",
+    "enchanters_bench": "*",
+    "primitive_menagerie": "*",
+    "soulbound_summoner": "*"
+  }
+}

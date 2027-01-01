@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "": {
+            "model": "warhost:block/structure/gate_proxy"
+        }
+    }
+}

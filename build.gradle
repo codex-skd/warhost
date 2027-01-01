@@ -1,0 +1,96 @@
+plugins {
+    id 'fabric-loom' version "${loom_version}"
+    id 'maven-publish'
+}
+
+version = project.mod_version
+group = project.mod_group_id
+
+base {
+    archivesName = "${mod_id}-${minecraft_version}-fabric-${loader_version}"
+}
+
+repositories {
+}
+
+sourceSets {
+    gametest {
+        java {
+            srcDirs = ['src/main/java']
+            include 'com/skd/warhost/gametest/**'
+        }
+        resources.srcDirs = ['src/gametest/resources']
+        compileClasspath += sourceSets.main.compileClasspath + sourceSets.main.output
+        runtimeClasspath += sourceSets.main.runtimeClasspath + sourceSets.main.output
+    }
+}
+
+loom {
+    accessWidenerPath = file('src/main/resources/warhost.accesswidener')
+
+    runs {
+        gameTestServer {
+            server()
+            name = 'GameTest Server'
+            source sourceSets.gametest
+            runDir = 'run/gametest'
+            property 'fabric-api.gametest'
+            property 'fabric-api.gametest.report-file', file('build/gametest/report.xml').absolutePath
+        }
+    }
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings loom.officialMojangMappings()
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+}
+
+// GameTests are compiled by the gametest source set; Epic Fight has no Fabric 1.21.1 build.
+sourceSets.main.java {
+    exclude 'com/skd/warhost/gametest/**'
+    exclude 'com/skd/warhost/compat/epicfight/**'
+}
+
+processResources {
+    def modVersion = project.version
+    inputs.property 'version', modVersion
+    exclude 'templates/**'
+    exclude '**/*.bbmodel'
+
+    filesMatching('fabric.mod.json') {
+        expand 'version': modVersion
+    }
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+    withSourcesJar()
+}
+
+tasks.named('sourcesJar', Jar).configure {
+    exclude 'templates/**'
+    exclude '**/*.bbmodel'
+}
+
+tasks.withType(Jar).configureEach {
+    // Bundle the GPL-3.0 license and the attribution notice into every artifact.
+    from(rootProject.file('LICENSE'))
+    from(rootProject.file('NOTICE'))
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 21
+}
+
+publishing {
+    publications {
+        create('mavenJava', MavenPublication) {
+            from components.java
+        }
+    }
+}

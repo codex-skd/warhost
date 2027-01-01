@@ -1,0 +1,74 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "warhost:manual",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "warhost:wooden_hammer",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "warhost:engineering_station",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "warhost:iron_spear",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:item",
+          "name": "warhost:iron_halberd",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:item",
+          "name": "warhost:iron_lance",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:item",
+          "name": "warhost:food_bundle",
+          "weight": 15,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "warhost:steel_ingot",
+          "weight": 15,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 50
+        }
+      ]
+    }
+  ]
+}

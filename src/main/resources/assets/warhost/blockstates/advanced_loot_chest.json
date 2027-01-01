@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "warhost:block/structure/advanced_loot_chest",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "warhost:block/structure/advanced_loot_chest",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "warhost:block/structure/advanced_loot_chest",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "warhost:block/structure/advanced_loot_chest",
+      "y": 270
+    }
+  }
+}

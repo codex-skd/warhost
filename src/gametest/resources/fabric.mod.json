@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "warhost_gametest",
+  "version": "0.0.0",
+  "name": "Warhost GameTests",
+  "environment": "*",
+  "license": "GPL-3.0-or-later",
+  "depends": {
+    "warhost": "*",
+    "fabric-api": "*"
+  },
+  "entrypoints": {
+    "fabric-gametest": [
+      "com.skd.warhost.gametest.BorderGeometryGameTest",
+      "com.skd.warhost.gametest.ChairGameTest",
+      "com.skd.warhost.gametest.ChairOffsetMeasurementGameTest",
+      "com.skd.warhost.gametest.ChunkTicketsGameTest",
+      "com.skd.warhost.gametest.ConverterPhaseA7GameTest",
+      "com.skd.warhost.gametest.EngineeringStationGameTest",
+      "com.skd.warhost.gametest.FullPackConversionGameTest",
+      "com.skd.warhost.gametest.ItemTransferGameTest",
+      "com.skd.warhost.gametest.LegacyItemStacksGameTest",
+      "com.skd.warhost.gametest.LootTableEquivalencesGameTest",
+      "com.skd.warhost.gametest.LootTableGenerator",
+      "com.skd.warhost.gametest.MenuOpeningGameTest",
+      "com.skd.warhost.gametest.NetworkPacketsGameTest",
+      "com.skd.warhost.gametest.NoFriendlyFirePotionGameTest",
+      "com.skd.warhost.gametest.NpcAttributesGameTest",
+      "com.skd.warhost.gametest.NpcFixesGameTest",
+      "com.skd.warhost.gametest.RecipesGameTest",
+      "com.skd.warhost.gametest.ServerEventsGameTest",
+      "com.skd.warhost.gametest.ShieldGameTest",
+      "com.skd.warhost.gametest.SpawnerEntityIdsGameTest",
+      "com.skd.warhost.gametest.StructureConversionGameTest",
+      "com.skd.warhost.gametest.TemplateRuleRegistryGameTest",
+      "com.skd.warhost.gametest.TemplateTileDataGameTest",
+      "com.skd.warhost.gametest.TorqueMachinesGameTest",
+      "com.skd.warhost.gametest.UrnCoffinLootGameTest"
+    ]
+  }
+}

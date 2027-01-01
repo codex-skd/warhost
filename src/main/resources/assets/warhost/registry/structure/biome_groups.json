@@ -1,0 +1,85 @@
+{
+    "biome_groups": {
+        "amazon": [
+        ],
+        "smingol": [
+        ],
+        "barbarian": [
+        ],
+        "xoltec": [
+        ],
+        "kong": [
+        ],
+        "pirate": [
+        ],
+        "brigand": [
+        ],
+        "coven": [
+        ],
+        "evil": [
+        ],
+        "giant": [
+        ],
+        "ishtari": [
+        ],
+        "icelord": [
+        ],
+        "lizardmen": [
+        ],
+        "minossian": [
+        ],
+        "empire": [
+            "minecraft:forest",
+            "minecraft:meadow",
+            "minecraft:taiga"
+        ],
+        "witchbane": [
+        ],
+        "buffloka": [
+        ],
+        "zimba": [
+        ],
+        "norska": [
+        ],
+        "nogg": [
+            "minecraft:windswept_forest",
+            "minecraft:plains",
+            "minecraft:birch_forest",
+            "minecraft:flower_forest"
+        ],
+        "sealsker": [
+        ],
+        "sarkonid": [
+        ],
+        "vyncan": [
+        ],
+        "wizardly": [
+        ],
+        "orc": [
+        ],
+        "undead": [
+        ],
+        "vampire": [
+        ],
+        "dwarf": [
+        ],
+        "elf": [
+        ],
+        "ent": [
+        ],
+        "gnome": [
+        ],
+        "hobbit": [
+        ],
+        "rakshasa": [
+        ],
+        "good": [
+        ],
+        "beaches generic": [
+        ],
+        "ruins generic": [
+        ],
+        "gog goblins": [
+        ]
+    }
+}

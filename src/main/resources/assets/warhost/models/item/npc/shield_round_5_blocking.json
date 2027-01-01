@@ -1,0 +1,6 @@
+{
+    "parent": "warhost:item/npc/shield_round_blocking",
+    "textures": {
+        "0": "warhost:items/npc/shield_round_5"
+    }
+}

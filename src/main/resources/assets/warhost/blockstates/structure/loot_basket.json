@@ -1,0 +1,64 @@
+{
+    "variants": {
+        "facing=north,double=true,visible=true": {
+            "model": "warhost:block/structure/double_loot_basket"
+        },
+        "facing=north,double=true,visible=false": {
+            "model": "warhost:block/structure/invisible_basket"
+        },
+        "facing=north,double=false,visible=true": {
+            "model": "warhost:block/structure/loot_basket"
+        },
+        "facing=north,double=false,visible=false": {
+            "model": "warhost:block/structure/invisible_basket"
+        },
+        "facing=south,double=true,visible=true": {
+            "model": "warhost:block/structure/double_loot_basket",
+            "y": 180
+        },
+        "facing=south,double=true,visible=false": {
+            "model": "warhost:block/structure/invisible_basket",
+            "y": 180
+        },
+        "facing=south,double=false,visible=true": {
+            "model": "warhost:block/structure/loot_basket",
+            "y": 180
+        },
+        "facing=south,double=false,visible=false": {
+            "model": "warhost:block/structure/invisible_basket",
+            "y": 180
+        },
+        "facing=east,double=true,visible=true": {
+            "model": "warhost:block/structure/double_loot_basket",
+            "y": 90
+        },
+        "facing=east,double=true,visible=false": {
+            "model": "warhost:block/structure/invisible_basket",
+            "y": 90
+        },
+        "facing=east,double=false,visible=true": {
+            "model": "warhost:block/structure/loot_basket",
+            "y": 90
+        },
+        "facing=east,double=false,visible=false": {
+            "model": "warhost:block/structure/invisible_basket",
+            "y": 90
+        },
+        "facing=west,double=true,visible=true": {
+            "model": "warhost:block/structure/double_loot_basket",
+            "y": 270
+        },
+        "facing=west,double=true,visible=false": {
+            "model": "warhost:block/structure/invisible_basket",
+            "y": 270
+        },
+        "facing=west,double=false,visible=true": {
+            "model": "warhost:block/structure/loot_basket",
+            "y": 270
+        },
+        "facing=west,double=false,visible=false": {
+            "model": "warhost:block/structure/invisible_basket",
+            "y": 270
+        }
+    }
+}

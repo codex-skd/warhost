@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "": {
+            "model": "warhost:block/core/engineering_station"
+        }
+    }
+}

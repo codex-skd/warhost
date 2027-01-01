@@ -1,0 +1,44 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "warhost:items/structure/gates/gate_wood_basic"
+    },
+    "overrides": [
+        {
+            "predicate": {
+                "warhost:gate_type": 0.0625
+            },
+            "model": "warhost:item/legacy/structure_gate_spawner_gate_iron_basic_item"
+        },
+        {
+            "predicate": {
+                "warhost:gate_type": 0.25
+            },
+            "model": "warhost:item/legacy/structure_gate_spawner_gate_wood_single_item"
+        },
+        {
+            "predicate": {
+                "warhost:gate_type": 0.3125
+            },
+            "model": "warhost:item/legacy/structure_gate_spawner_gate_iron_single_item"
+        },
+        {
+            "predicate": {
+                "warhost:gate_type": 0.5
+            },
+            "model": "warhost:item/legacy/structure_gate_spawner_gate_wood_double_item"
+        },
+        {
+            "predicate": {
+                "warhost:gate_type": 0.5625
+            },
+            "model": "warhost:item/legacy/structure_gate_spawner_gate_iron_double_item"
+        },
+        {
+            "predicate": {
+                "warhost:gate_type": 0.75
+            },
+            "model": "warhost:item/legacy/structure_gate_spawner_gate_wood_rotating_item"
+        }
+    ]
+}

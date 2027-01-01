@@ -1,0 +1,9 @@
+{
+    "parent": "minecraft:block/cube_bottom_top",
+    "textures": {
+        "particle": "warhost:blocks/automation/warehouse_storage_small_side",
+        "bottom": "warhost:blocks/automation/warehouse_storage_small_bottom",
+        "top": "warhost:blocks/automation/warehouse_storage_small_top",
+        "side": "warhost:blocks/automation/warehouse_storage_small_side"
+    }
+}

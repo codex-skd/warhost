@@ -1,0 +1,12 @@
+{
+    "parent": "minecraft:block/cube",
+    "textures": {
+        "particle": "warhost:blocks/automation/warehouse_control_front",
+        "down": "warhost:blocks/automation/warehouse_control_bottom",
+        "up": "warhost:blocks/automation/warehouse_control_top",
+        "north": "warhost:blocks/automation/warehouse_control_front",
+        "east": "warhost:blocks/automation/warehouse_control_right",
+        "south": "warhost:blocks/automation/warehouse_control_rear",
+        "west": "warhost:blocks/automation/warehouse_control_left"
+    }
+}

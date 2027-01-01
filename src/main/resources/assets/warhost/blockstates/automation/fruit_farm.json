@@ -1,0 +1,34 @@
+{
+    "variants": {
+        "facing=north,active=true": {
+            "model": "warhost:block/legacy/automation_fruit_farm_north_true_model"
+        },
+        "facing=north,active=false": {
+            "model": "warhost:block/legacy/automation_fruit_farm_north_false_model"
+        },
+        "facing=south,active=true": {
+            "model": "warhost:block/legacy/automation_fruit_farm_south_true_model",
+            "y": 180
+        },
+        "facing=south,active=false": {
+            "model": "warhost:block/legacy/automation_fruit_farm_south_false_model",
+            "y": 180
+        },
+        "facing=west,active=true": {
+            "model": "warhost:block/legacy/automation_fruit_farm_west_true_model",
+            "y": 270
+        },
+        "facing=west,active=false": {
+            "model": "warhost:block/legacy/automation_fruit_farm_west_false_model",
+            "y": 270
+        },
+        "facing=east,active=true": {
+            "model": "warhost:block/legacy/automation_fruit_farm_east_true_model",
+            "y": 90
+        },
+        "facing=east,active=false": {
+            "model": "warhost:block/legacy/automation_fruit_farm_east_false_model",
+            "y": 90
+        }
+    }
+}
