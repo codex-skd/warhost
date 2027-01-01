@@ -1,0 +1,7 @@
+{
+    "parent": "warhost:block/structure/stool",
+    "textures": {
+        "0": "minecraft:block/oak_planks",
+        "particle": "minecraft:block/oak_planks"
+    }
+}

@@ -1,0 +1,7 @@
+{
+    "parent": "minecraft:block/cube_all",
+    "textures": {
+        "all": "warhost:blocks/structure/gate_proxy",
+        "particle": "warhost:blocks/structure/gate_proxy"
+    }
+}

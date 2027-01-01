@@ -1,0 +1,11 @@
+{
+  "parent": "warhost:item/npc/stone_shield",
+  "overrides": [
+    {
+      "predicate": {
+        "blocking": 1.0
+      },
+      "model": "warhost:item/npc/stone_shield_blocking"
+    }
+  ]
+}

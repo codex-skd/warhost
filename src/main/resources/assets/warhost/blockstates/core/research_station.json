@@ -1,0 +1,196 @@
+{
+    "variants": {
+        "facing=south,has_book=false=model,facing=west,has_book=false=model,facing=north,has_book=false=model,facing=east,has_book=false=model,facing=south,has_book=true=model,facing=west,has_book=true=model,facing=north,has_book=true=model,facing=east,has_book=true=model": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=model,facing=north,has_book=false=model,facing=east,has_book=false=model,facing=south,has_book=true=model,facing=west,has_book=true=model,facing=north,has_book=true=model,facing=east,has_book=true=y": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=model,facing=north,has_book=false=model,facing=east,has_book=false=model,facing=south,has_book=true=model,facing=west,has_book=true=model,facing=north,has_book=true=y,facing=east,has_book=true=model": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=model,facing=north,has_book=false=model,facing=east,has_book=false=model,facing=south,has_book=true=model,facing=west,has_book=true=model,facing=north,has_book=true=y,facing=east,has_book=true=y": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=model,facing=north,has_book=false=model,facing=east,has_book=false=model,facing=south,has_book=true=model,facing=west,has_book=true=y,facing=north,has_book=true=model,facing=east,has_book=true=model": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=model,facing=north,has_book=false=model,facing=east,has_book=false=model,facing=south,has_book=true=model,facing=west,has_book=true=y,facing=north,has_book=true=model,facing=east,has_book=true=y": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=model,facing=north,has_book=false=model,facing=east,has_book=false=model,facing=south,has_book=true=model,facing=west,has_book=true=y,facing=north,has_book=true=y,facing=east,has_book=true=model": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=model,facing=north,has_book=false=model,facing=east,has_book=false=model,facing=south,has_book=true=model,facing=west,has_book=true=y,facing=north,has_book=true=y,facing=east,has_book=true=y": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=model,facing=north,has_book=false=model,facing=east,has_book=false=y,facing=south,has_book=true=model,facing=west,has_book=true=model,facing=north,has_book=true=model,facing=east,has_book=true=model": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=model,facing=north,has_book=false=model,facing=east,has_book=false=y,facing=south,has_book=true=model,facing=west,has_book=true=model,facing=north,has_book=true=model,facing=east,has_book=true=y": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=model,facing=north,has_book=false=model,facing=east,has_book=false=y,facing=south,has_book=true=model,facing=west,has_book=true=model,facing=north,has_book=true=y,facing=east,has_book=true=model": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=model,facing=north,has_book=false=model,facing=east,has_book=false=y,facing=south,has_book=true=model,facing=west,has_book=true=model,facing=north,has_book=true=y,facing=east,has_book=true=y": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=model,facing=north,has_book=false=model,facing=east,has_book=false=y,facing=south,has_book=true=model,facing=west,has_book=true=y,facing=north,has_book=true=model,facing=east,has_book=true=model": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=model,facing=north,has_book=false=model,facing=east,has_book=false=y,facing=south,has_book=true=model,facing=west,has_book=true=y,facing=north,has_book=true=model,facing=east,has_book=true=y": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=model,facing=north,has_book=false=model,facing=east,has_book=false=y,facing=south,has_book=true=model,facing=west,has_book=true=y,facing=north,has_book=true=y,facing=east,has_book=true=model": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=model,facing=north,has_book=false=model,facing=east,has_book=false=y,facing=south,has_book=true=model,facing=west,has_book=true=y,facing=north,has_book=true=y,facing=east,has_book=true=y": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=model,facing=north,has_book=false=y,facing=east,has_book=false=model,facing=south,has_book=true=model,facing=west,has_book=true=model,facing=north,has_book=true=model,facing=east,has_book=true=model": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=model,facing=north,has_book=false=y,facing=east,has_book=false=model,facing=south,has_book=true=model,facing=west,has_book=true=model,facing=north,has_book=true=model,facing=east,has_book=true=y": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=model,facing=north,has_book=false=y,facing=east,has_book=false=model,facing=south,has_book=true=model,facing=west,has_book=true=model,facing=north,has_book=true=y,facing=east,has_book=true=model": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=model,facing=north,has_book=false=y,facing=east,has_book=false=model,facing=south,has_book=true=model,facing=west,has_book=true=model,facing=north,has_book=true=y,facing=east,has_book=true=y": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=model,facing=north,has_book=false=y,facing=east,has_book=false=model,facing=south,has_book=true=model,facing=west,has_book=true=y,facing=north,has_book=true=model,facing=east,has_book=true=model": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=model,facing=north,has_book=false=y,facing=east,has_book=false=model,facing=south,has_book=true=model,facing=west,has_book=true=y,facing=north,has_book=true=model,facing=east,has_book=true=y": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=model,facing=north,has_book=false=y,facing=east,has_book=false=model,facing=south,has_book=true=model,facing=west,has_book=true=y,facing=north,has_book=true=y,facing=east,has_book=true=model": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=model,facing=north,has_book=false=y,facing=east,has_book=false=model,facing=south,has_book=true=model,facing=west,has_book=true=y,facing=north,has_book=true=y,facing=east,has_book=true=y": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=model,facing=north,has_book=false=y,facing=east,has_book=false=y,facing=south,has_book=true=model,facing=west,has_book=true=model,facing=north,has_book=true=model,facing=east,has_book=true=model": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=model,facing=north,has_book=false=y,facing=east,has_book=false=y,facing=south,has_book=true=model,facing=west,has_book=true=model,facing=north,has_book=true=model,facing=east,has_book=true=y": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=model,facing=north,has_book=false=y,facing=east,has_book=false=y,facing=south,has_book=true=model,facing=west,has_book=true=model,facing=north,has_book=true=y,facing=east,has_book=true=model": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=model,facing=north,has_book=false=y,facing=east,has_book=false=y,facing=south,has_book=true=model,facing=west,has_book=true=model,facing=north,has_book=true=y,facing=east,has_book=true=y": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=model,facing=north,has_book=false=y,facing=east,has_book=false=y,facing=south,has_book=true=model,facing=west,has_book=true=y,facing=north,has_book=true=model,facing=east,has_book=true=model": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=model,facing=north,has_book=false=y,facing=east,has_book=false=y,facing=south,has_book=true=model,facing=west,has_book=true=y,facing=north,has_book=true=model,facing=east,has_book=true=y": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=model,facing=north,has_book=false=y,facing=east,has_book=false=y,facing=south,has_book=true=model,facing=west,has_book=true=y,facing=north,has_book=true=y,facing=east,has_book=true=model": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=model,facing=north,has_book=false=y,facing=east,has_book=false=y,facing=south,has_book=true=model,facing=west,has_book=true=y,facing=north,has_book=true=y,facing=east,has_book=true=y": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=y,facing=north,has_book=false=model,facing=east,has_book=false=model,facing=south,has_book=true=model,facing=west,has_book=true=model,facing=north,has_book=true=model,facing=east,has_book=true=model": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=y,facing=north,has_book=false=model,facing=east,has_book=false=model,facing=south,has_book=true=model,facing=west,has_book=true=model,facing=north,has_book=true=model,facing=east,has_book=true=y": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=y,facing=north,has_book=false=model,facing=east,has_book=false=model,facing=south,has_book=true=model,facing=west,has_book=true=model,facing=north,has_book=true=y,facing=east,has_book=true=model": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=y,facing=north,has_book=false=model,facing=east,has_book=false=model,facing=south,has_book=true=model,facing=west,has_book=true=model,facing=north,has_book=true=y,facing=east,has_book=true=y": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=y,facing=north,has_book=false=model,facing=east,has_book=false=model,facing=south,has_book=true=model,facing=west,has_book=true=y,facing=north,has_book=true=model,facing=east,has_book=true=model": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=y,facing=north,has_book=false=model,facing=east,has_book=false=model,facing=south,has_book=true=model,facing=west,has_book=true=y,facing=north,has_book=true=model,facing=east,has_book=true=y": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=y,facing=north,has_book=false=model,facing=east,has_book=false=model,facing=south,has_book=true=model,facing=west,has_book=true=y,facing=north,has_book=true=y,facing=east,has_book=true=model": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=y,facing=north,has_book=false=model,facing=east,has_book=false=model,facing=south,has_book=true=model,facing=west,has_book=true=y,facing=north,has_book=true=y,facing=east,has_book=true=y": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=y,facing=north,has_book=false=model,facing=east,has_book=false=y,facing=south,has_book=true=model,facing=west,has_book=true=model,facing=north,has_book=true=model,facing=east,has_book=true=model": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=y,facing=north,has_book=false=model,facing=east,has_book=false=y,facing=south,has_book=true=model,facing=west,has_book=true=model,facing=north,has_book=true=model,facing=east,has_book=true=y": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=y,facing=north,has_book=false=model,facing=east,has_book=false=y,facing=south,has_book=true=model,facing=west,has_book=true=model,facing=north,has_book=true=y,facing=east,has_book=true=model": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=y,facing=north,has_book=false=model,facing=east,has_book=false=y,facing=south,has_book=true=model,facing=west,has_book=true=model,facing=north,has_book=true=y,facing=east,has_book=true=y": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=y,facing=north,has_book=false=model,facing=east,has_book=false=y,facing=south,has_book=true=model,facing=west,has_book=true=y,facing=north,has_book=true=model,facing=east,has_book=true=model": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=y,facing=north,has_book=false=model,facing=east,has_book=false=y,facing=south,has_book=true=model,facing=west,has_book=true=y,facing=north,has_book=true=model,facing=east,has_book=true=y": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=y,facing=north,has_book=false=model,facing=east,has_book=false=y,facing=south,has_book=true=model,facing=west,has_book=true=y,facing=north,has_book=true=y,facing=east,has_book=true=model": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=y,facing=north,has_book=false=model,facing=east,has_book=false=y,facing=south,has_book=true=model,facing=west,has_book=true=y,facing=north,has_book=true=y,facing=east,has_book=true=y": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=y,facing=north,has_book=false=y,facing=east,has_book=false=model,facing=south,has_book=true=model,facing=west,has_book=true=model,facing=north,has_book=true=model,facing=east,has_book=true=model": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=y,facing=north,has_book=false=y,facing=east,has_book=false=model,facing=south,has_book=true=model,facing=west,has_book=true=model,facing=north,has_book=true=model,facing=east,has_book=true=y": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=y,facing=north,has_book=false=y,facing=east,has_book=false=model,facing=south,has_book=true=model,facing=west,has_book=true=model,facing=north,has_book=true=y,facing=east,has_book=true=model": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=y,facing=north,has_book=false=y,facing=east,has_book=false=model,facing=south,has_book=true=model,facing=west,has_book=true=model,facing=north,has_book=true=y,facing=east,has_book=true=y": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=y,facing=north,has_book=false=y,facing=east,has_book=false=model,facing=south,has_book=true=model,facing=west,has_book=true=y,facing=north,has_book=true=model,facing=east,has_book=true=model": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=y,facing=north,has_book=false=y,facing=east,has_book=false=model,facing=south,has_book=true=model,facing=west,has_book=true=y,facing=north,has_book=true=model,facing=east,has_book=true=y": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=y,facing=north,has_book=false=y,facing=east,has_book=false=model,facing=south,has_book=true=model,facing=west,has_book=true=y,facing=north,has_book=true=y,facing=east,has_book=true=model": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=y,facing=north,has_book=false=y,facing=east,has_book=false=model,facing=south,has_book=true=model,facing=west,has_book=true=y,facing=north,has_book=true=y,facing=east,has_book=true=y": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=y,facing=north,has_book=false=y,facing=east,has_book=false=y,facing=south,has_book=true=model,facing=west,has_book=true=model,facing=north,has_book=true=model,facing=east,has_book=true=model": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=y,facing=north,has_book=false=y,facing=east,has_book=false=y,facing=south,has_book=true=model,facing=west,has_book=true=model,facing=north,has_book=true=model,facing=east,has_book=true=y": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=y,facing=north,has_book=false=y,facing=east,has_book=false=y,facing=south,has_book=true=model,facing=west,has_book=true=model,facing=north,has_book=true=y,facing=east,has_book=true=model": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=y,facing=north,has_book=false=y,facing=east,has_book=false=y,facing=south,has_book=true=model,facing=west,has_book=true=model,facing=north,has_book=true=y,facing=east,has_book=true=y": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=y,facing=north,has_book=false=y,facing=east,has_book=false=y,facing=south,has_book=true=model,facing=west,has_book=true=y,facing=north,has_book=true=model,facing=east,has_book=true=model": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=y,facing=north,has_book=false=y,facing=east,has_book=false=y,facing=south,has_book=true=model,facing=west,has_book=true=y,facing=north,has_book=true=model,facing=east,has_book=true=y": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=y,facing=north,has_book=false=y,facing=east,has_book=false=y,facing=south,has_book=true=model,facing=west,has_book=true=y,facing=north,has_book=true=y,facing=east,has_book=true=model": {
+            "model": "warhost:block/core/research_station"
+        },
+        "facing=south,has_book=false=model,facing=west,has_book=false=y,facing=north,has_book=false=y,facing=east,has_book=false=y,facing=south,has_book=true=model,facing=west,has_book=true=y,facing=north,has_book=true=y,facing=east,has_book=true=y": {
+            "model": "warhost:block/core/research_station"
+        }
+    }
+}

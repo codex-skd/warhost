@@ -1,0 +1,6 @@
+{
+    "parent": "warhost:item/npc/shield_tribal_blocking",
+    "textures": {
+        "0": "warhost:items/npc/shield_tribal_1"
+    }
+}

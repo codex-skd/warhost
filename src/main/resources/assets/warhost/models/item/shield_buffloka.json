@@ -1,0 +1,11 @@
+{
+  "parent": "warhost:item/npc/shield_buffloka",
+  "overrides": [
+    {
+      "predicate": {
+        "blocking": 1.0
+      },
+      "model": "warhost:item/npc/shield_buffloka_blocking"
+    }
+  ]
+}

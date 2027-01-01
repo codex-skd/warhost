@@ -1,0 +1,151 @@
+package com.skd.warhost.vehicle.input;
+
+import com.skd.warhost.core.input.InputHandler;
+import com.skd.warhost.vehicle.config.AWVehicleStatics;
+import com.skd.warhost.vehicle.entity.VehicleBase;
+import com.skd.warhost.vehicle.init.AWVehicleMenus;
+import com.skd.warhost.vehicle.network.PacketVehicleInput;
+import net.minecraft.client.KeyMapping;
+import net.minecraft.client.Minecraft;
+import net.minecraft.network.chat.Component;
+import net.minecraft.world.phys.HitResult;
+import net.neoforged.api.distmarker.Dist;
+import net.neoforged.api.distmarker.OnlyIn;
+import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.neoforge.client.event.ClientTickEvent;
+import net.neoforged.neoforge.client.event.RegisterKeyMappingsEvent;
+import org.lwjgl.glfw.GLFW;
+
+import java.util.LinkedHashSet;
+import java.util.Set;
+
+@OnlyIn(Dist.CLIENT)
+@EventBusSubscriber(modid = "warhost", value = Dist.CLIENT)
+public class VehicleInputHandler {
+    private static final String CATEGORY = "key.categories.warhost.vehicle";
+
+    private static final KeyMapping FORWARD = create(AWVehicleStatics.KEY_VEHICLE_FORWARD, GLFW.GLFW_KEY_W);
+    private static final KeyMapping REVERSE = create(AWVehicleStatics.KEY_VEHICLE_REVERSE, GLFW.GLFW_KEY_S);
+    private static final KeyMapping LEFT = create(AWVehicleStatics.KEY_VEHICLE_LEFT, GLFW.GLFW_KEY_A);
+    private static final KeyMapping RIGHT = create(AWVehicleStatics.KEY_VEHICLE_RIGHT, GLFW.GLFW_KEY_D);
+    private static final KeyMapping ASCEND_AIM_UP = create(AWVehicleStatics.KEY_VEHICLE_ASCEND_AIM_UP, GLFW.GLFW_KEY_R);
+    private static final KeyMapping DESCEND_AIM_DOWN = create(AWVehicleStatics.KEY_VEHICLE_DESCEND_AIM_DOWN, GLFW.GLFW_KEY_F);
+    private static final KeyMapping FIRE = create(AWVehicleStatics.KEY_VEHICLE_FIRE, GLFW.GLFW_KEY_SPACE);
+    private static final KeyMapping AMMO_PREV = create(AWVehicleStatics.KEY_VEHICLE_AMMO_PREV, GLFW.GLFW_KEY_T);
+    private static final KeyMapping AMMO_NEXT = create(AWVehicleStatics.KEY_VEHICLE_AMMO_NEXT, GLFW.GLFW_KEY_G);
+    private static final KeyMapping TURRET_LEFT = create(AWVehicleStatics.KEY_VEHICLE_TURRET_LEFT, GLFW.GLFW_KEY_Z);
+    private static final KeyMapping TURRET_RIGHT = create(AWVehicleStatics.KEY_VEHICLE_TURRET_RIGHT, GLFW.GLFW_KEY_X);
+    private static final KeyMapping MOUSE_AIM = create(AWVehicleStatics.KEY_VEHICLE_MOUSE_AIM, GLFW.GLFW_KEY_C);
+    private static final KeyMapping AMMO_SELECT = create(AWVehicleStatics.KEY_VEHICLE_AMMO_SELECT, GLFW.GLFW_KEY_V);
+
+    private static KeyMapping create(String name, int key) {
+        KeyMapping mapping = new KeyMapping(name, key, CATEGORY);
+        mapping.setKeyConflictContext(VehicleKeyConflictContext.INSTANCE);
+        return mapping;
+    }
+
+    private static final Set<IVehicleMovementHandler> MOVEMENT_HANDLERS = new LinkedHashSet<>();
+    private static boolean initialized = false;
+
+    private VehicleInputHandler() {
+    }
+
+    public static void initKeyBindings(RegisterKeyMappingsEvent event) {
+        event.register(FORWARD);
+        event.register(REVERSE);
+        event.register(LEFT);
+        event.register(RIGHT);
+        event.register(ASCEND_AIM_UP);
+        event.register(DESCEND_AIM_DOWN);
+        event.register(FIRE);
+        event.register(AMMO_PREV);
+        event.register(AMMO_NEXT);
+        event.register(TURRET_LEFT);
+        event.register(TURRET_RIGHT);
+        event.register(MOUSE_AIM);
+        event.register(AMMO_SELECT);
+        initCallbacks();
+    }
+
+    private static void initCallbacks() {
+        if (initialized) {
+            return;
+        }
+        initialized = true;
+        MOVEMENT_HANDLERS.add(new IVehicleMovementHandler.Impl(FORWARD, REVERSE, p -> p.setForwardInput((byte) 1)));
+        MOVEMENT_HANDLERS.add(new IVehicleMovementHandler.Impl(REVERSE, FORWARD, p -> p.setForwardInput((byte) -1)));
+        MOVEMENT_HANDLERS.add(new IVehicleMovementHandler.Impl(RIGHT, LEFT, p -> p.setTurnInput((byte) 1)));
+        MOVEMENT_HANDLERS.add(new IVehicleMovementHandler.Impl(LEFT, RIGHT, p -> p.setTurnInput((byte) -1)));
+        MOVEMENT_HANDLERS.add(new IVehicleMovementHandler.Impl(ASCEND_AIM_UP, DESCEND_AIM_DOWN, p -> p.setPowerInput((byte) 1)));
+        MOVEMENT_HANDLERS.add(new IVehicleMovementHandler.Impl(DESCEND_AIM_DOWN, ASCEND_AIM_UP, p -> p.setPowerInput((byte) -1)));
+        MOVEMENT_HANDLERS.add(new IVehicleMovementHandler.Impl(TURRET_RIGHT, TURRET_LEFT, p -> p.setRotationInput((byte) 1)));
+        MOVEMENT_HANDLERS.add(new IVehicleMovementHandler.Impl(TURRET_LEFT, TURRET_RIGHT, p -> p.setRotationInput((byte) -1)));
+
+        InputHandler.registerCallback(MOUSE_AIM, () -> AWVehicleStatics.clientSettings.enableMouseAim = !AWVehicleStatics.clientSettings.enableMouseAim);
+        InputHandler.registerCallback(FIRE, new VehicleCallback(VehicleInputHandler::handleFireAction));
+        InputHandler.registerCallback(ASCEND_AIM_UP, new VehicleCallback(v -> v.firingHelper.handleAimKeyInput(-1, 0)));
+        InputHandler.registerCallback(DESCEND_AIM_DOWN, new VehicleCallback(v -> v.firingHelper.handleAimKeyInput(1, 0)));
+        InputHandler.registerCallback(TURRET_LEFT, new VehicleCallback(v -> v.firingHelper.handleAimKeyInput(0, -1)));
+        InputHandler.registerCallback(TURRET_RIGHT, new VehicleCallback(v -> v.firingHelper.handleAimKeyInput(0, 1)));
+        InputHandler.registerCallback(AMMO_NEXT, new VehicleCallback(VehicleBase::setNextAmmo));
+        InputHandler.registerCallback(AMMO_PREV, new VehicleCallback(VehicleBase::setPreviousAmmo));
+        InputHandler.registerCallback(AMMO_SELECT, new VehicleCallback(VehicleInputHandler::handleAmmoSelectAction));
+    }
+
+    private static void handleAmmoSelectAction(VehicleBase vehicle) {
+        Minecraft mc = Minecraft.getInstance();
+        if (!vehicle.isAmmoLoaded()) {
+            if (mc.player != null) {
+                mc.player.displayClientMessage(Component.translatable("gui.ancientwarfarevehicles.ammo.no_ammo"), true);
+            }
+            return;
+        }
+        if (!vehicle.vehicleType.getValidAmmoTypes().isEmpty()) {
+            AWVehicleMenus.openVehicleAmmoSelection(mc.player, vehicle);
+        }
+    }
+
+    private static void handleFireAction(VehicleBase vehicle) {
+        Minecraft mc = Minecraft.getInstance();
+        String configName = vehicle.vehicleType.getConfigName();
+        if (!vehicle.isAmmoLoaded() && !(configName.equals("battering_ram") || configName.equals("boat_transport")
+                || configName.equals("chest_cart"))) {
+            if (mc.player != null) {
+                mc.player.displayClientMessage(Component.translatable("gui.ancientwarfarevehicles.ammo.no_ammo"), true);
+            }
+        }
+        if (vehicle.isAimable()) {
+            vehicle.firingHelper.handleFireInput();
+        }
+    }
+
+    @SubscribeEvent
+    public static void onClientTick(ClientTickEvent.Post event) {
+        Minecraft mc = Minecraft.getInstance();
+        if (mc.player == null || mc.level == null) {
+            return;
+        }
+        if (mc.player.getVehicle() instanceof VehicleBase vehicle) {
+            handleTickInput(vehicle);
+            if (AWVehicleStatics.clientSettings.enableMouseAim && vehicle.tickCount % 5 == 0) {
+                handleMouseAimUpdate(vehicle);
+            }
+        }
+    }
+
+    private static void handleMouseAimUpdate(VehicleBase vehicle) {
+        HitResult hit = Minecraft.getInstance().hitResult;
+        if (hit != null && hit.getType() != HitResult.Type.MISS) {
+            vehicle.firingHelper.handleAimInput(hit.getLocation());
+        }
+    }
+
+    private static void handleTickInput(VehicleBase vehicle) {
+        PacketVehicleInput pkt = new PacketVehicleInput(vehicle);
+        MOVEMENT_HANDLERS.stream()
+                .filter(h -> h.getKeyBinding().isDown() && !h.getReverseKeyBinding().isDown())
+                .forEach(h -> h.updatePacket(pkt));
+        com.skd.warhost.core.network.NetworkHandler.sendToServer(pkt);
+    }
+}

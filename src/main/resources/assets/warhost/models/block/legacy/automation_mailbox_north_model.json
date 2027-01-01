@@ -1,0 +1,12 @@
+{
+    "parent": "minecraft:block/cube",
+    "textures": {
+        "particle": "warhost:blocks/automation/mailbox_front",
+        "down": "warhost:blocks/automation/mailbox_bottom",
+        "up": "warhost:blocks/automation/mailbox_top",
+        "north": "warhost:blocks/automation/mailbox_front",
+        "east": "warhost:blocks/automation/mailbox_right",
+        "south": "warhost:blocks/automation/mailbox_rear",
+        "west": "warhost:blocks/automation/mailbox_left"
+    }
+}

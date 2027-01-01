@@ -1,0 +1,62 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "warhost:items/automation/wooden_gear"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 0
+      },
+      "model": "warhost:item/legacy/automation_component_wooden_gear_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "warhost:item/legacy/automation_component_iron_gear_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2
+      },
+      "model": "warhost:item/legacy/automation_component_steel_gear_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3
+      },
+      "model": "warhost:item/legacy/automation_component_wooden_bearings_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4
+      },
+      "model": "warhost:item/legacy/automation_component_iron_bearings_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5
+      },
+      "model": "warhost:item/legacy/automation_component_steel_bearings_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6
+      },
+      "model": "warhost:item/legacy/automation_component_wooden_shaft_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7
+      },
+      "model": "warhost:item/legacy/automation_component_iron_shaft_item"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8
+      },
+      "model": "warhost:item/legacy/automation_component_steel_shaft_item"
+    }
+  ]
+}

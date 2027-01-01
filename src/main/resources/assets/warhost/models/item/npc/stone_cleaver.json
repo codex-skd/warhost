@@ -1,0 +1,6 @@
+{
+    "parent": "warhost:item/npc/wooden_cleaver",
+    "textures": {
+        "0": "warhost:items/npc/stone_cleaver"
+    }
+}

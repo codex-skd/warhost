@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "invisible=false,variant=stone": {
+      "model": "warhost:block/structure/stone_coffin_stone"
+    },
+    "invisible=false,variant=sandstone": {
+      "model": "warhost:block/structure/stone_coffin_sandstone"
+    },
+    "invisible=false,variant=prismarine": {
+      "model": "warhost:block/structure/stone_coffin_prismarine"
+    },
+    "invisible=false,variant=demonic": {
+      "model": "warhost:block/structure/stone_coffin_demonic"
+    },
+    "invisible=true,variant=stone": {
+      "model": "warhost:block/structure/stone_coffin_stone"
+    },
+    "invisible=true,variant=sandstone": {
+      "model": "warhost:block/structure/stone_coffin_sandstone"
+    },
+    "invisible=true,variant=prismarine": {
+      "model": "warhost:block/structure/stone_coffin_prismarine"
+    },
+    "invisible=true,variant=demonic": {
+      "model": "warhost:block/structure/stone_coffin_demonic"
+    }
+  }
+}

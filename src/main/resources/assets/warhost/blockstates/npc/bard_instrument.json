@@ -1,0 +1,16 @@
+{
+    "variants": {
+        "variant=lute": {
+            "model": "warhost:item/legacy/npc_bard_instrument_lute_item"
+        },
+        "variant=flute": {
+            "model": "warhost:item/legacy/npc_bard_instrument_flute_item"
+        },
+        "variant=harp": {
+            "model": "warhost:item/legacy/npc_bard_instrument_harp_item"
+        },
+        "variant=drum": {
+            "model": "warhost:item/legacy/npc_bard_instrument_drum_item"
+        }
+    }
+}

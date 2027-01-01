@@ -1,0 +1,25 @@
+{
+    "variants": {
+        "variant=vehicle_upgrade_speed": {
+            "model": "warhost:item/legacy/vehicle_upgrade_vehicle_upgrade_speed_item"
+        },
+        "variant=vehicle_upgrade_aim": {
+            "model": "warhost:item/legacy/vehicle_upgrade_vehicle_upgrade_aim_item"
+        },
+        "variant=vehicle_upgrade_reload": {
+            "model": "warhost:item/legacy/vehicle_upgrade_vehicle_upgrade_reload_item"
+        },
+        "variant=vehicle_upgrade_power": {
+            "model": "warhost:item/legacy/vehicle_upgrade_vehicle_upgrade_power_item"
+        },
+        "variant=vehicle_upgrade_turret_pitch": {
+            "model": "warhost:item/legacy/vehicle_upgrade_vehicle_upgrade_turret_pitch_item"
+        },
+        "variant=vehicle_upgrade_pitch_up": {
+            "model": "warhost:item/legacy/vehicle_upgrade_vehicle_upgrade_pitch_up_item"
+        },
+        "variant=vehicle_upgrade_pitch_down": {
+            "model": "warhost:item/legacy/vehicle_upgrade_vehicle_upgrade_pitch_down_item"
+        }
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "variants": {
+        "size=small": {
+            "model": "warhost:block/legacy/automation_warehouse_storage_small_model"
+        },
+        "size=medium": {
+            "model": "warhost:block/legacy/automation_warehouse_storage_medium_model"
+        },
+        "size=large": {
+            "model": "warhost:block/legacy/automation_warehouse_storage_large_model"
+        }
+    }
+}

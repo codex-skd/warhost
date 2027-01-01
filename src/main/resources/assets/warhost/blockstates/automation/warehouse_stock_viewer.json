@@ -1,0 +1,19 @@
+{
+    "variants": {
+        "facing=north": {
+            "model": "warhost:block/legacy/automation_warehouse_stock_viewer_north_model"
+        },
+        "facing=south": {
+            "model": "warhost:block/legacy/automation_warehouse_stock_viewer_south_model",
+            "y": 180
+        },
+        "facing=west": {
+            "model": "warhost:block/legacy/automation_warehouse_stock_viewer_west_model",
+            "y": 270
+        },
+        "facing=east": {
+            "model": "warhost:block/legacy/automation_warehouse_stock_viewer_east_model",
+            "y": 90
+        }
+    }
+}

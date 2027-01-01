@@ -1,0 +1,4263 @@
+{
+  "bard.tune1": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:npc/bard/drums-103",
+        "stream": false
+      }
+    ]
+  },
+  "bard.tune2": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:npc/bard/lord-112",
+        "stream": false
+      }
+    ]
+  },
+  "bard.tune3": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:npc/bard/master-122",
+        "stream": false
+      }
+    ]
+  },
+  "bard.tune4": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:npc/bard/suonatore_di_liuto",
+        "stream": false
+      }
+    ]
+  },
+  "bard.tune5": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:npc/bard/teller-130-1",
+        "stream": false
+      }
+    ]
+  },
+  "bard.tune6": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:npc/bard/teller-130-2",
+        "stream": false
+      }
+    ]
+  },
+  "barbarian_attack": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/barbarian_attack_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/barbarian_attack_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/barbarian_attack_3",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/barbarian_attack_4",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/barbarian_attack_5",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/barbarian_attack_6",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "barbarian_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/barbarian_hurt_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/barbarian_hurt_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/barbarian_hurt_3",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/barbarian_hurt_4",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/barbarian_hurt_5",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "beast_attack": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/beast_attack_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/beast_attack_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/beast_attack_3",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "beast_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/beast_death_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/beast_death_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/beast_death_3",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "beast_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/beast_hurt_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/beast_hurt_2",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "brigand_attack": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/brigand_attack_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/brigand_attack_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/brigand_attack_3",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/brigand_attack_4",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/brigand_attack_5",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/brigand_attack_6",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "brigand_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/brigand_death_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/brigand_death_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/brigand_death_3",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/brigand_death_4",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/brigand_death_5",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "brigand_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/brigand_hurt_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/brigand_hurt_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/brigand_hurt_3",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/brigand_hurt_4",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/brigand_hurt_5",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "coven_dryad_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/coven_dryad_death_1",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "coven_dryad_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/coven_dryad_hurt_1",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "coven_familiar_attack": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/coven_familiar_attack_1",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "coven_familiar_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/coven_familiar_death_1",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "coven_familiar_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/coven_familiar_hurt_1",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "coven_puppet_attack": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/coven_puppet_attack_1",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "coven_puppet_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/coven_puppet_death_1",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "coven_puppet_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/coven_puppet_hurt_1",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "coven_satyr_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/coven_satyr_death_1",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "coven_satyr_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/coven_satyr_hurt_1",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "coven_scarecrow_attack": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/coven_scarecrow_attack_1",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "coven_scarecrow_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/coven_scarecrow_death_1",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "coven_scarecrow_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/coven_scarecrow_hurt_1",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "coven_witch_attack": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/coven_witch_attack_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/coven_witch_attack_2",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "coven_witch_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/coven_witch_death_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/coven_witch_death_2",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "coven_witch_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/coven_witch_hurt_1",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "dwarf_attack": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/dwarf_attack_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/dwarf_attack_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/dwarf_attack_3",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "dwarf_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/dwarf_death_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/dwarf_death_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/dwarf_death_3",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/dwarf_death_4",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "dwarf_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/dwarf_hurt_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/dwarf_hurt_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/dwarf_hurt_3",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/dwarf_hurt_4",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "elf_attack": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/elf_attack_1",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "elf_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/elf_death_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/elf_death_2",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "elf_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/elf_hurt_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/elf_hurt_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/elf_hurt_3",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "ent_attack": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/ent_attack_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/ent_attack_2",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "ent_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/ent_death_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/ent_death_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/ent_death_3",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "ent_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/ent_hurt_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/ent_hurt_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/ent_hurt_3",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "gargoyle_attack": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/gargoyle_attack_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/gargoyle_attack_2",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "gargoyle_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/gargoyle_death_1",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "gargoyle_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/gargoyle_hurt_1",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "giant_attack": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/giant_attack_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/giant_attack_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/giant_attack_3",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/giant_attack_4",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "giant_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/giant_death_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/giant_death_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/giant_death_3",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/giant_death_4",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "giant_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/giant_hurt_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/giant_hurt_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/giant_hurt_3",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/giant_hurt_4",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/giant_hurt_5",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "gnome_attack": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/gnome_attack_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/gnome_attack_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/gnome_attack_3",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "gnome_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/gnome_death_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/gnome_death_2",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "gnome_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/gnome_hurt_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/gnome_hurt_2",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "gremlin_attack": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/gremlin_attack_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/gremlin_attack_2",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "gremlin_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/gremlin_death_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/gremlin_death_2",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "gremlin_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/gremlin_hurt_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/gremlin_hurt_2",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "hobbit_attack": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/hobbit_attack_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/hobbit_attack_2",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "hobbit_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/hobbit_death_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/hobbit_death_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/hobbit_death_3",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "hobbit_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/hobbit_hurt_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/hobbit_hurt_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/hobbit_hurt_3",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "human_attack": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/human_attack_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_attack_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_attack_3",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_attack_4",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_attack_5",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_attack_6",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_attack_7",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_attack_8",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_attack_9",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_attack_10",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "human_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/human_death_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_death_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_death_3",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_death_4",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_death_5",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_death_6",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_death_7",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_death_8",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_death_9",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_death_10",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_death_11",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_death_12",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_death_13",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_death_14",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_death_15",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_death_16",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "human_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/human_hurt_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_hurt_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_hurt_3",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_hurt_4",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_hurt_5",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_hurt_6",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_hurt_7",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_hurt_8",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_hurt_9",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_hurt_10",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_hurt_11",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_hurt_12",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_hurt_13",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "human_female_attack": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/human_female_attack_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_female_attack_2",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "human_female_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/human_female_death_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_female_death_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_female_death_3",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_female_death_4",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_female_death_5",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "human_female_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/human_female_hurt_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_female_hurt_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_female_hurt_3",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_female_hurt_4",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_female_hurt_5",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/human_female_hurt_6",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "ishtari_anubite_attack": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/ishtari_anubite_attack_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/ishtari_anubite_attack_2",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "ishtari_anubite_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/ishtari_anubite_death_1",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "ishtari_anubite_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/ishtari_anubite_hurt_1",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "ishtari_mummy_attack": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/ishtari_mummy_attack_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/ishtari_mummy_attack_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/ishtari_mummy_attack_3",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/ishtari_mummy_attack_4",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "ishtari_mummy_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/ishtari_mummy_death_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/ishtari_mummy_death_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/ishtari_mummy_death_3",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "ishtari_mummy_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/ishtari_mummy_hurt_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/ishtari_mummy_hurt_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/ishtari_mummy_hurt_3",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "ishtari_pharoah_attack": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/ishtari_pharoah_attack_1",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "ishtari_pharoah_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/ishtari_pharoah_death_1",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "ishtari_pharoah_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/ishtari_pharoah_hurt_1",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "klown_attack": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/klown_attack_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/klown_attack_2",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "klown_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/klown_death_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/klown_death_2",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "klown_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/klown_hurt_1",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "kobold_attack": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/kobold_attack_1",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "kobold_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/kobold_death_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/kobold_death_2",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "kobold_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/kobold_hurt_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/kobold_hurt_2",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "kong_ape_attack": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/kong_ape_attack_1",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "kong_ape_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/kong_ape_death_1",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "kong_ape_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/kong_ape_hurt_1",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "lizardman_ambient": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/lizardman_ambient_1",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "lizardman_attack": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/lizardman_attack_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/lizardman_attack_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/lizardman_attack_3",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/lizardman_attack_4",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/lizardman_attack_5",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "lizardman_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/lizardman_death_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/lizardman_death_2",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "lizardman_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/lizardman_hurt_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/lizardman_hurt_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/lizardman_hurt_3",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/lizardman_hurt_4",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "malice_attack": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/malice_attack_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/malice_attack_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/malice_attack_3",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "malice_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/malice_death_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/malice_death_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/malice_death_3",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/malice_death_4",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "malice_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/malice_hurt_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/malice_hurt_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/malice_hurt_3",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/malice_hurt_4",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/malice_hurt_5",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "monster_attack": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/monster_attack_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/monster_attack_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/monster_attack_3",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "monster_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/monster_death_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/monster_death_2",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "monster_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/monster_hurt_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/monster_hurt_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/monster_hurt_3",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "norska_attack": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/norska_attack_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/norska_attack_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/norska_attack_3",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/norska_attack_4",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "norska_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/norska_death_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/norska_death_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/norska_death_3",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "norska_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/norska_hurt_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/norska_hurt_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/norska_hurt_3",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/norska_hurt_4",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "orc_ambient": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/orc_ambient_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/orc_ambient_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/orc_ambient_3",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/orc_ambient_4",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "orc_attack": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/orc_attack_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/orc_attack_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/orc_attack_3",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/orc_attack_4",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "orc_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/orc_death_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/orc_death_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/orc_death_3",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/orc_death_4",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/orc_death_5",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/orc_death_6",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/orc_death_7",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "orc_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/orc_hurt_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/orc_hurt_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/orc_hurt_3",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/orc_hurt_4",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/orc_hurt_5",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/orc_hurt_6",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "orc_uruk_attack": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/orc_uruk_attack_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/orc_uruk_attack_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/orc_uruk_attack_3",
+        "weight": 2,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/orc_uruk_attack_4",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/orc_uruk_attack_5",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "orc_uruk_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/orc_uruk_death_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/orc_uruk_death_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/orc_uruk_death_3",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/orc_uruk_death_4",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "orc_uruk_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/orc_uruk_hurt_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/orc_uruk_hurt_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/orc_uruk_hurt_3",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/orc_uruk_hurt_4",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/orc_uruk_hurt_5",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/orc_uruk_hurt_6",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/orc_uruk_hurt_7",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "pirate_ambient": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/pirate_ambient_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/pirate_ambient_2",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "pirate_attack": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/pirate_attack_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/pirate_attack_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/pirate_attack_3",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/pirate_attack_4",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/pirate_attack_5",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/pirate_attack_6",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/pirate_attack_7",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "pirate_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/pirate_death_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/pirate_death_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/pirate_death_3",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/pirate_death_4",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/pirate_death_5",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "pirate_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/pirate_hurt_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/pirate_hurt_2",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "skeleton_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/skeleton_death_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/skeleton_death_2",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "skeleton_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/skeleton_hurt_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/skeleton_hurt_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/skeleton_hurt_3",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "vampire_attack": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/vampire_attack_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/vampire_attack_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/vampire_attack_3",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/vampire_attack_4",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "vampire_boss_attack": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/vampire_boss_attack_1",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "vampire_boss_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/vampire_boss_death_1",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "vampire_boss_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/vampire_boss_hurt_1",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "vampire_bride_attack": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/vampire_bride_attack_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/vampire_bride_attack_2",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "vampire_bride_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/vampire_bride_death_1",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "vampire_bride_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/vampire_bride_hurt_1",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "vampire_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/vampire_death_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/vampire_death_2",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "vampire_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/vampire_hurt_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/vampire_hurt_2",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "zombie_ambient": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/zombie_ambient_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/zombie_ambient_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/zombie_ambient_3",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/zombie_ambient_4",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/zombie_ambient_5",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "zombie_attack": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/zombie_attack_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/zombie_attack_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/zombie_attack_3",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/zombie_attack_4",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/zombie_attack_5",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/zombie_attack_6",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/zombie_attack_7",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "zombie_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/zombie_death_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/zombie_death_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/zombie_death_3",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/zombie_death_4",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/zombie_death_5",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "zombie_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "warhost:npc/zombie_hurt_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/zombie_hurt_2",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/zombie_hurt_3",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/zombie_hurt_4",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/zombie_hurt_5",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:npc/zombie_hurt_6",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "teleport_in": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:events/teleport_in",
+        "stream": false
+      }
+    ]
+  },
+  "teleport_out": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:events/teleport_out",
+        "stream": false
+      }
+    ]
+  },
+  "ballista_bolt_hit_entity": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:vehicle/ballista_bolt_hit_entity",
+        "stream": false
+      }
+    ]
+  },
+  "ballista_bolt_hit_ground": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:vehicle/ballista_bolt_hit_ground",
+        "stream": false
+      }
+    ]
+  },
+  "ballista_launch": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:vehicle/ballista_launch_1",
+        "stream": false
+      },
+      {
+        "name": "warhost:vehicle/ballista_launch_2",
+        "stream": false
+      }
+    ]
+  },
+  "ballista_reload": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:vehicle/ballista_reload",
+        "stream": false
+      }
+    ]
+  },
+  "battering_ram_hit_iron": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:vehicle/battering_ram_hit_iron_1",
+        "stream": false
+      },
+      {
+        "name": "warhost:vehicle/battering_ram_hit_iron_2",
+        "stream": false
+      }
+    ]
+  },
+  "battering_ram_hit_stone": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:vehicle/battering_ram_hit_stone_1",
+        "stream": false
+      },
+      {
+        "name": "warhost:vehicle/battering_ram_hit_stone_2",
+        "stream": false
+      }
+    ]
+  },
+  "battering_ram_hit_wood": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:vehicle/battering_ram_hit_wood_1",
+        "stream": false
+      },
+      {
+        "name": "warhost:vehicle/battering_ram_hit_wood_2",
+        "stream": false
+      }
+    ]
+  },
+  "battering_ram_launch": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:vehicle/battering_ram_launch",
+        "stream": false
+      }
+    ]
+  },
+  "catapult_launch": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:vehicle/catapult_launch_1",
+        "stream": false
+      },
+      {
+        "name": "warhost:vehicle/catapult_launch_2",
+        "stream": false
+      },
+      {
+        "name": "warhost:vehicle/catapult_launch_3",
+        "stream": false
+      }
+    ]
+  },
+  "catapult_reload": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:vehicle/catapult_reload",
+        "stream": false
+      }
+    ]
+  },
+  "giant_trebuchet_launch": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:vehicle/giant_trebuchet_launch",
+        "stream": false
+      }
+    ]
+  },
+  "trebuchet_launch": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:vehicle/trebuchet_launch_1",
+        "stream": false
+      },
+      {
+        "name": "warhost:vehicle/trebuchet_launch_2",
+        "stream": false
+      }
+    ]
+  },
+  "trebuchet_reload": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:vehicle/trebuchet_reload",
+        "stream": false
+      }
+    ]
+  },
+  "vehicle_moving": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:vehicle/vehicle_moving",
+        "stream": false
+      }
+    ]
+  },
+  "protection_flag_claim": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:protection_flag_claim",
+        "stream": false
+      }
+    ]
+  },
+  "coffin_opens": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:coffin_opens",
+        "stream": false
+      }
+    ]
+  },
+  "stone_coffin_opens": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:stone_coffin",
+        "stream": false
+      }
+    ]
+  },
+  "sandstone_sarcophagus_opens": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:sandstone_sarcophagus",
+        "stream": false
+      }
+    ]
+  },
+  "prismarine_coffin_opens": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:prismarine_coffin",
+        "stream": false
+      }
+    ]
+  },
+  "demonic_coffin_opens": {
+    "category": "neutral",
+    "sounds": [
+      "warhost:demonic_coffin",
+      "warhost:demonic_coffin_2"
+    ]
+  },
+  "urn_break": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:urn_break",
+        "stream": false
+      }
+    ]
+  },
+  "coin_stack_break": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:coinstack_break",
+        "stream": false
+      }
+    ]
+  },
+  "coin_stack_interact": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:coinstack_interact",
+        "stream": false
+      }
+    ]
+  },
+  "iron_gate": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:iron_gate",
+        "stream": false
+      }
+    ]
+  },
+  "iron_gate_break": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:iron_gate_break",
+        "stream": false
+      }
+    ]
+  },
+  "wooden_gate": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:wooden_gate",
+        "stream": false
+      }
+    ]
+  },
+  "wooden_gate_break": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:wooden_gate_break_1",
+        "weight": 1,
+        "stream": false
+      },
+      {
+        "name": "warhost:wooden_gate_break_2",
+        "weight": 1,
+        "stream": false
+      }
+    ]
+  },
+  "barbarian_drums_cautious": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/barbarian_drums_cautious",
+        "stream": true
+      }
+    ]
+  },
+  "barbarian_drums_distant": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/barbarian_drums_distant",
+        "stream": true
+      }
+    ]
+  },
+  "barbarian_drums_slow_short": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/barbarian_drums_slow_short",
+        "stream": true
+      }
+    ]
+  },
+  "barbarian_drums_warning": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/barbarian_drums_warning",
+        "stream": true
+      }
+    ]
+  },
+  "barracks_ambiance": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/barracks_ambiance",
+        "stream": true
+      }
+    ]
+  },
+  "clock_grandfather_chimes": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/clock_grandfather_chimes",
+        "stream": true
+      }
+    ]
+  },
+  "creepy_chittering": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/creepy_chittering",
+        "stream": true
+      }
+    ]
+  },
+  "creepy_crypt_voice_1": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/creepy_crypt_voice_1",
+        "stream": false
+      }
+    ]
+  },
+  "creepy_crypt_voice_2": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/creepy_crypt_voice_2",
+        "stream": false
+      }
+    ]
+  },
+  "creepy_crypt_voice_4": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/creepy_crypt_voice_4",
+        "stream": false
+      }
+    ]
+  },
+  "creepy_droning_1": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/creepy_droning_1",
+        "stream": true
+      }
+    ]
+  },
+  "creepy_droning_2": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/creepy_droning_2",
+        "stream": true
+      }
+    ]
+  },
+  "creepy_evil_girl": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/creepy_evil_girl",
+        "stream": false
+      }
+    ]
+  },
+  "creepy_ghostly_breath": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/creepy_ghostly_breath",
+        "stream": false
+      }
+    ]
+  },
+  "creepy_ghostly_whisper": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/creepy_ghostly_whisper",
+        "stream": false
+      }
+    ]
+  },
+  "creepy_knock_knock": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/creepy_knock_knock",
+        "stream": true
+      }
+    ]
+  },
+  "creepy_spooky_ravens": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/creepy_spooky_ravens",
+        "stream": false
+      }
+    ]
+  },
+  "cthulhu": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/cthulhu",
+        "stream": true
+      }
+    ]
+  },
+  "cthulhu_background_1": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/cthulhu_background_1",
+        "stream": true
+      }
+    ]
+  },
+  "cthulhu_background_2": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/cthulhu_background_2",
+        "stream": true
+      }
+    ]
+  },
+  "cthulhu_background_3": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/cthulhu_background_3",
+        "stream": true
+      }
+    ]
+  },
+  "del_cashinhand": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/del_cashinhand",
+        "stream": false
+      }
+    ]
+  },
+  "del_cowboy": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/del_cowboy",
+        "stream": false
+      }
+    ]
+  },
+  "del_dontbeaplonker": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/del_dontbeaplonker",
+        "stream": false
+      }
+    ]
+  },
+  "del_dozytwonk": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/del_dozytwonk",
+        "stream": false
+      }
+    ]
+  },
+  "del_gonnabecushty": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/del_gonnabecushty",
+        "stream": false
+      }
+    ]
+  },
+  "del_keepyourmitsoff": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/del_keepyourmitsoff",
+        "stream": false
+      }
+    ]
+  },
+  "del_millionares": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/del_millionares",
+        "stream": false
+      }
+    ]
+  },
+  "del_moneyforoldrope": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/del_moneyforoldrope",
+        "stream": false
+      }
+    ]
+  },
+  "del_ohshutupyoutart": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/del_ohshutupyoutart",
+        "stream": false
+      }
+    ]
+  },
+  "del_packitin": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/del_packitin",
+        "stream": false
+      }
+    ]
+  },
+  "del_plonker": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/del_plonker",
+        "stream": false
+      }
+    ]
+  },
+  "del_youdipstick": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/del_youdipstick",
+        "stream": false
+      }
+    ]
+  },
+  "del_youpranny": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/del_youpranny",
+        "stream": false
+      }
+    ]
+  },
+  "empire_church_bell": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/empire_church_bell",
+        "stream": false
+      }
+    ]
+  },
+  "witchbane_church_entry": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/witchbane_church_entry",
+        "stream": false
+      }
+    ]
+  },
+  "witchbane_nuns_chant": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/witchbane_nuns_chant",
+        "stream": false
+      }
+    ]
+  },
+  "evil_ambience_1": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/evil_ambience_1",
+        "stream": true
+      }
+    ]
+  },
+  "evil_ambience_2": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/evil_ambience_2",
+        "stream": true
+      }
+    ]
+  },
+  "evil_dark_prayer": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/evil_dark_prayer",
+        "stream": true
+      }
+    ]
+  },
+  "evil_demonichaunting1": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/evil_demonichaunting1",
+        "stream": true
+      }
+    ]
+  },
+  "evil_demonichaunting2": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/evil_demonichaunting2",
+        "stream": true
+      }
+    ]
+  },
+  "evil_demonichaunting3": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/evil_demonichaunting3",
+        "stream": true
+      }
+    ]
+  },
+  "evil_demonichaunting4": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/evil_demonichaunting4",
+        "stream": false
+      }
+    ]
+  },
+  "evil_getout": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/evil_getout",
+        "stream": false
+      }
+    ]
+  },
+  "gong_large": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/gong_large",
+        "stream": true
+      }
+    ]
+  },
+  "gongs_1": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/gongs_1",
+        "stream": false
+      }
+    ]
+  },
+  "gongs_2": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/gongs_2",
+        "stream": false
+      }
+    ]
+  },
+  "gongs_3": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/gongs_3",
+        "stream": false
+      }
+    ]
+  },
+  "gongs_4": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/gongs_4",
+        "stream": false
+      }
+    ]
+  },
+  "gongs_5": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/gongs_5",
+        "stream": true
+      }
+    ]
+  },
+  "gongs_6": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/gongs_6",
+        "stream": false
+      }
+    ]
+  },
+  "grindstone_generic": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/grindstone_generic",
+        "stream": true
+      }
+    ]
+  },
+  "guardians_church_choir": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/guardians_church_choir",
+        "stream": true
+      }
+    ]
+  },
+  "haunted_graveyard": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/haunted_graveyard",
+        "stream": false
+      }
+    ]
+  },
+  "haunted_graveyard_entry_ambience": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/haunted_graveyard_entry_ambience",
+        "stream": true
+      }
+    ]
+  },
+  "haunted_graveyard_tree_rustling_leaves": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/haunted_graveyard_tree_rustling_leaves",
+        "stream": true
+      }
+    ]
+  },
+  "haunted_graveyard_wind_in_trees_01": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/haunted_graveyard_wind_in_trees_01",
+        "stream": false
+      }
+    ]
+  },
+  "haunted_graveyard_wind_in_trees_02": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/haunted_graveyard_wind_in_trees_02",
+        "stream": false
+      }
+    ]
+  },
+  "haunted_graveyard_wind_in_trees_03": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/haunted_graveyard_wind_in_trees_03",
+        "stream": false
+      }
+    ]
+  },
+  "haunted_graveyard_wind_in_trees_04": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/haunted_graveyard_wind_in_trees_04",
+        "stream": false
+      }
+    ]
+  },
+  "horn_1": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/horn_1",
+        "stream": false
+      }
+    ]
+  },
+  "horn_3": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/horn_3",
+        "stream": false
+      }
+    ]
+  },
+  "horn_5": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/horn_5",
+        "stream": true
+      }
+    ]
+  },
+  "horn_6": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/horn_6",
+        "stream": false
+      }
+    ]
+  },
+  "horn_7": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/horn_7",
+        "stream": true
+      }
+    ]
+  },
+  "horn_8": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/horn_8",
+        "stream": true
+      }
+    ]
+  },
+  "jungle_drums_1": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/jungle_drums_1",
+        "stream": true
+      }
+    ]
+  },
+  "jungle_drums_2": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/jungle_drums_2",
+        "stream": false
+      }
+    ]
+  },
+  "location_sigh_1": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/location_sigh_1",
+        "stream": false
+      }
+    ]
+  },
+  "magical_appearance": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/magical_appearance",
+        "stream": false
+      }
+    ]
+  },
+  "market_generic_2": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/market_generic_2",
+        "stream": true
+      }
+    ]
+  },
+  "myth_boldpredictions": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/myth_boldpredictions",
+        "stream": true
+      }
+    ]
+  },
+  "myth_pithhelmet": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/myth_pithhelmet",
+        "stream": true
+      }
+    ]
+  },
+  "mythbusters_eyebrow": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/mythbusters_eyebrow",
+        "stream": false
+      }
+    ]
+  },
+  "mythbusters_quack": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/mythbusters_quack",
+        "stream": false
+      }
+    ]
+  },
+  "mythbusters_theresyourproblem": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/mythbusters_theresyourproblem",
+        "stream": false
+      }
+    ]
+  },
+  "nogg_church_bells": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/nogg_church_bells",
+        "stream": true
+      }
+    ]
+  },
+  "nogg_clock_tower": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/nogg_clock_tower",
+        "stream": true
+      }
+    ]
+  },
+  "pirate_pugwash": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/pirate_pugwash",
+        "stream": true
+      }
+    ]
+  },
+  "religious_church_bells_12": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/religious_church_bells_12",
+        "stream": true
+      }
+    ]
+  },
+  "sarkonid_music": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/sarkonid_music",
+        "stream": true
+      }
+    ]
+  },
+  "undead_spooky": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/undead_spooky",
+        "stream": true
+      }
+    ]
+  },
+  "undead_whispering_voices": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/undead_whispering_voices",
+        "stream": false
+      }
+    ]
+  },
+  "undead_ambience": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/undead_ambience",
+        "stream": true
+      }
+    ]
+  },
+  "undead_haunting": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/undead_haunting",
+        "stream": false
+      }
+    ]
+  },
+  "undead_vampire_evil_laugh": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/undead_vampire_evil_laugh",
+        "stream": false
+      }
+    ]
+  },
+  "vampire_castle_organ_short": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/vampire_castle_organ_short",
+        "stream": true
+      }
+    ]
+  },
+  "vampire_organmusic": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/vampire_organmusic",
+        "stream": true
+      }
+    ]
+  },
+  "vampire_watcher": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/vampire_watcher",
+        "stream": false
+      }
+    ]
+  },
+  "vampire_crypt": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/vampire_crypt",
+        "stream": true
+      }
+    ]
+  },
+  "vampire_ghostly_voices": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/vampire_ghostly_voices",
+        "stream": true
+      }
+    ]
+  },
+  "vampire_whispers": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/vampire_whispers",
+        "stream": false
+      }
+    ]
+  },
+  "market_generic": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/market_generic",
+        "stream": true
+      }
+    ]
+  },
+  "village_carpenter_1": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/village_carpenter_1",
+        "stream": false
+      }
+    ]
+  },
+  "village_carpenter_2": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/village_carpenter_2",
+        "stream": false
+      }
+    ]
+  },
+  "village_carpenter_3": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/village_carpenter_3",
+        "stream": true
+      }
+    ]
+  },
+  "village_carpenter_4": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/village_carpenter_4",
+        "stream": false
+      }
+    ]
+  },
+  "village_carpenter_5": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/village_carpenter_5",
+        "stream": false
+      }
+    ]
+  },
+  "village_farm_ambience_3": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/village_farm_ambience_3",
+        "stream": true
+      }
+    ]
+  },
+  "village_general_ambience_1": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/village_general_ambience_1",
+        "stream": true
+      }
+    ]
+  },
+  "village_general_ambience_3": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/village_general_ambience_3",
+        "stream": true
+      }
+    ]
+  },
+  "village_lumberjack_1": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/village_lumberjack_1",
+        "stream": false
+      }
+    ]
+  },
+  "village_lumberjack_2": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/village_lumberjack_2",
+        "stream": false
+      }
+    ]
+  },
+  "village_market_general_background_1": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/village_market_general_background_1",
+        "stream": true
+      }
+    ]
+  },
+  "village_pigeons_1": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/village_pigeons_1",
+        "stream": false
+      }
+    ]
+  },
+  "village_pigeons_2": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/village_pigeons_2",
+        "stream": true
+      }
+    ]
+  },
+  "village_pigeons_3": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/village_pigeons_3",
+        "stream": false
+      }
+    ]
+  },
+  "village_tavern_ambient_loop": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/village_tavern_ambient_loop",
+        "stream": true
+      }
+    ]
+  },
+  "village_water_mill_wheel_turning": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/village_water_mill_wheel_turning",
+        "stream": true
+      }
+    ]
+  },
+  "village_weavers_loom": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/village_weavers_loom",
+        "stream": true
+      }
+    ]
+  },
+  "village_well_crank": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/village_well_crank",
+        "stream": false
+      }
+    ]
+  },
+  "village_windmill": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/village_windmill",
+        "stream": true
+      }
+    ]
+  },
+  "village_windmill_interior": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/village_windmill_interior",
+        "stream": true
+      }
+    ]
+  },
+  "village_windmill_sails_turning_1": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/village_windmill_sails_turning_1",
+        "stream": true
+      }
+    ]
+  },
+  "village_windmill_sails_turning_2": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/village_windmill_sails_turning_2",
+        "stream": false
+      }
+    ]
+  },
+  "volcano": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/volcano",
+        "stream": false
+      }
+    ]
+  },
+  "volcano_10": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/volcano_10",
+        "stream": false
+      }
+    ]
+  },
+  "volcano_2": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/volcano_2",
+        "stream": true
+      }
+    ]
+  },
+  "volcano_3": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/volcano_3",
+        "stream": true
+      }
+    ]
+  },
+  "volcano_4": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/volcano_4",
+        "stream": true
+      }
+    ]
+  },
+  "volcano_5": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/volcano_5",
+        "stream": true
+      }
+    ]
+  },
+  "volcano_6": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/volcano_6",
+        "stream": true
+      }
+    ]
+  },
+  "volcano_7": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/volcano_7",
+        "stream": true
+      }
+    ]
+  },
+  "volcano_8": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/volcano_8",
+        "stream": true
+      }
+    ]
+  },
+  "volcano_9": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/volcano_9",
+        "stream": false
+      }
+    ]
+  },
+  "volcano_erupts_1": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/volcano_erupts_1",
+        "stream": true
+      }
+    ]
+  },
+  "volcano_erupts_2": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/volcano_erupts_2",
+        "stream": true
+      }
+    ]
+  },
+  "volcano_erupts_3": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/volcano_erupts_3",
+        "stream": false
+      }
+    ]
+  },
+  "volcano_erupts_4": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/volcano_erupts_4",
+        "stream": false
+      }
+    ]
+  },
+  "volcano_explosion": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/volcano_explosion",
+        "stream": false
+      }
+    ]
+  },
+  "volcano_rumble": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/volcano_rumble",
+        "stream": false
+      }
+    ]
+  },
+  "volcano_1": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/volcano_1",
+        "stream": true
+      }
+    ]
+  },
+  "witch_house_1": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/witch_house_1",
+        "stream": true
+      }
+    ]
+  },
+  "witch_house_2_cackle": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/witch_house_2_cackle",
+        "stream": false
+      }
+    ]
+  },
+  "witch_house_2_hungry": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/witch_house_2_hungry",
+        "stream": false
+      }
+    ]
+  },
+  "witch_house_2_laugh_1": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/witch_house_2_laugh_1",
+        "stream": false
+      }
+    ]
+  },
+  "witch_house_2_oooh": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/witch_house_2_oooh",
+        "stream": false
+      }
+    ]
+  },
+  "witch_house_3": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/witch_house_3",
+        "stream": true
+      }
+    ]
+  },
+  "witch_house_4": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/witch_house_4",
+        "stream": true
+      }
+    ]
+  },
+  "witch_house_5_1": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/witch_house_5_1",
+        "stream": true
+      }
+    ]
+  },
+  "witch_house_5_2": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/witch_house_5_2",
+        "stream": true
+      }
+    ]
+  },
+  "witch_house_5_3": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/witch_house_5_3",
+        "stream": true
+      }
+    ]
+  },
+  "witch_house_bubbling_cauldron_1": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/witch_house_bubbling_cauldron_1",
+        "stream": false
+      }
+    ]
+  },
+  "witch_house_bubbling_cauldron_2": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/witch_house_bubbling_cauldron_2",
+        "stream": false
+      }
+    ]
+  },
+  "witch_house_bubbling_cauldron_3": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/witch_house_bubbling_cauldron_3",
+        "stream": false
+      }
+    ]
+  },
+  "witch_house_bubbling_cauldron_4": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/witch_house_bubbling_cauldron_4",
+        "stream": true
+      }
+    ]
+  },
+  "witch_house_bugs": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/witch_house_bugs",
+        "stream": true
+      }
+    ]
+  },
+  "witch_house_cat_screeching": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/witch_house_cat_screeching",
+        "stream": false
+      }
+    ]
+  },
+  "witch_house_crow_1": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/witch_house_crow_1",
+        "stream": false
+      }
+    ]
+  },
+  "witch_house_crow_2": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/witch_house_crow_2",
+        "stream": false
+      }
+    ]
+  },
+  "witch_house_mad_laugh": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/witch_house_mad_laugh",
+        "stream": false
+      }
+    ]
+  },
+  "witch_house_rats_squeak_1": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/witch_house_rats_squeak_1",
+        "stream": false
+      }
+    ]
+  },
+  "witch_house_rats_squeak_2": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/witch_house_rats_squeak_2",
+        "stream": false
+      }
+    ]
+  },
+  "witch_house_rats_squeak_3": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/witch_house_rats_squeak_3",
+        "stream": false
+      }
+    ]
+  },
+  "witch_house_toad_1": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/witch_house_toad_1",
+        "stream": false
+      }
+    ]
+  },
+  "witch_house_toad_2": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/witch_house_toad_2",
+        "stream": false
+      }
+    ]
+  },
+  "wizard_explosion_2": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/wizard_explosion_2",
+        "stream": false
+      }
+    ]
+  },
+  "wizard_tower_1": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/wizard_tower_1",
+        "stream": true
+      }
+    ]
+  },
+  "wizard_tower_10": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/wizard_tower_10",
+        "stream": true
+      }
+    ]
+  },
+  "wizard_tower_11": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/wizard_tower_11",
+        "stream": true
+      }
+    ]
+  },
+  "wizard_tower_12": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/wizard_tower_12",
+        "stream": true
+      }
+    ]
+  },
+  "wizard_tower_2": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/wizard_tower_2",
+        "stream": true
+      }
+    ]
+  },
+  "wizard_tower_3": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/wizard_tower_3",
+        "stream": true
+      }
+    ]
+  },
+  "wizard_tower_4": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/wizard_tower_4",
+        "stream": false
+      }
+    ]
+  },
+  "wizard_tower_5": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/wizard_tower_5",
+        "stream": true
+      }
+    ]
+  },
+  "wizard_tower_6": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/wizard_tower_6",
+        "stream": true
+      }
+    ]
+  },
+  "wizard_tower_7": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/wizard_tower_7",
+        "stream": true
+      }
+    ]
+  },
+  "wizard_tower_8": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/wizard_tower_8",
+        "stream": false
+      }
+    ]
+  },
+  "wizard_tower_9": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/wizard_tower_9",
+        "stream": false
+      }
+    ]
+  },
+  "wizards_tower_13": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/wizards_tower_13",
+        "stream": true
+      }
+    ]
+  },
+  "wizards_tower_14": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/wizards_tower_14",
+        "stream": false
+      }
+    ]
+  },
+  "wizards_tower_15": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/wizards_tower_15",
+        "stream": false
+      }
+    ]
+  },
+  "wizards_tower_16": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/wizards_tower_16",
+        "stream": false
+      }
+    ]
+  },
+  "wizards_tower_17": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/wizards_tower_17",
+        "stream": false
+      }
+    ]
+  },
+  "wizards_tower_18": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/wizards_tower_18",
+        "stream": false
+      }
+    ]
+  },
+  "xoltec_long_drum_beat": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/xoltec_long_drum_beat",
+        "stream": true
+      }
+    ]
+  },
+  "xoltec_pyramid_drums": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/xoltec_pyramid_drums",
+        "stream": true
+      }
+    ]
+  },
+  "xoltec_temple_flute": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/xoltec_temple_flute",
+        "stream": true
+      }
+    ]
+  },
+  "xoltec_town_drums": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/xoltec_town_drums",
+        "stream": true
+      }
+    ]
+  },
+  "xoltec_town_flutes": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/xoltec_town_flutes",
+        "stream": true
+      }
+    ]
+  },
+  "xoltec_town_long": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/xoltec_town_long",
+        "stream": true
+      }
+    ]
+  },
+  "yo_way_yo": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/yo_way_yo",
+        "stream": true
+      }
+    ]
+  },
+  "zimba_drums_2": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/zimba_drums_2",
+        "stream": true
+      }
+    ]
+  },
+  "zimba_village_dance": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/zimba_village_dance",
+        "stream": true
+      }
+    ]
+  },
+  "evil_boogiemancackle": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "warhost:structures/evil_boogiemancackle",
+        "stream": false
+      }
+    ]
+  }
+}

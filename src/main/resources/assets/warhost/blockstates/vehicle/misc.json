@@ -1,0 +1,70 @@
+{
+    "variants": {
+        "variant=flame_charge": {
+            "model": "warhost:item/legacy/vehicle_misc_flame_charge_item"
+        },
+        "variant=explosive_charge": {
+            "model": "warhost:item/legacy/vehicle_misc_explosive_charge_item"
+        },
+        "variant=rocket_charge": {
+            "model": "warhost:item/legacy/vehicle_misc_rocket_charge_item"
+        },
+        "variant=cluster_charge": {
+            "model": "warhost:item/legacy/vehicle_misc_cluster_charge_item"
+        },
+        "variant=napalm_charge": {
+            "model": "warhost:item/legacy/vehicle_misc_napalm_charge_item"
+        },
+        "variant=clay_casing": {
+            "model": "warhost:item/legacy/vehicle_misc_clay_casing_item"
+        },
+        "variant=iron_casing": {
+            "model": "warhost:item/legacy/vehicle_misc_iron_casing_item"
+        },
+        "variant=mobility_unit": {
+            "model": "warhost:item/legacy/vehicle_misc_mobility_unit_item"
+        },
+        "variant=turret_components": {
+            "model": "warhost:item/legacy/vehicle_misc_turret_components_item"
+        },
+        "variant=torsion_unit": {
+            "model": "warhost:item/legacy/vehicle_misc_torsion_unit_item"
+        },
+        "variant=counter_weight_unit": {
+            "model": "warhost:item/legacy/vehicle_misc_counter_weight_unit_item"
+        },
+        "variant=powder_case": {
+            "model": "warhost:item/legacy/vehicle_misc_powder_case_item"
+        },
+        "variant=equipment_bay": {
+            "model": "warhost:item/legacy/vehicle_misc_equipment_bay_item"
+        },
+        "variant=rough_wood": {
+            "model": "warhost:item/legacy/vehicle_misc_rough_wood_item"
+        },
+        "variant=treated_wood": {
+            "model": "warhost:item/legacy/vehicle_misc_treated_wood_item"
+        },
+        "variant=ironshod_wood": {
+            "model": "warhost:item/legacy/vehicle_misc_ironshod_wood_item"
+        },
+        "variant=iron_core_wood": {
+            "model": "warhost:item/legacy/vehicle_misc_iron_core_wood_item"
+        },
+        "variant=rough_iron": {
+            "model": "warhost:item/legacy/vehicle_misc_rough_iron_item"
+        },
+        "variant=fine_iron": {
+            "model": "warhost:item/legacy/vehicle_misc_fine_iron_item"
+        },
+        "variant=tempered_iron": {
+            "model": "warhost:item/legacy/vehicle_misc_tempered_iron_item"
+        },
+        "variant=minor_alloy": {
+            "model": "warhost:item/legacy/vehicle_misc_minor_alloy_item"
+        },
+        "variant=major_alloy": {
+            "model": "warhost:item/legacy/vehicle_misc_major_alloy_item"
+        }
+    }
+}

@@ -1,0 +1,37 @@
+{
+    "variants": {
+        "variant=bounds_medium": {
+            "model": "warhost:item/legacy/automation_worksite_upgrade_bounds_medium_item"
+        },
+        "variant=bounds_large": {
+            "model": "warhost:item/legacy/automation_worksite_upgrade_bounds_large_item"
+        },
+        "variant=quarry_medium": {
+            "model": "warhost:item/legacy/automation_worksite_upgrade_quarry_medium_item"
+        },
+        "variant=quarry_large": {
+            "model": "warhost:item/legacy/automation_worksite_upgrade_quarry_large_item"
+        },
+        "variant=enchanted_tools_1": {
+            "model": "warhost:item/legacy/automation_worksite_upgrade_enchanted_tools_1_item"
+        },
+        "variant=enchanted_tools_2": {
+            "model": "warhost:item/legacy/automation_worksite_upgrade_enchanted_tools_2_item"
+        },
+        "variant=quality_tools_1": {
+            "model": "warhost:item/legacy/automation_worksite_upgrade_quality_tools_1_item"
+        },
+        "variant=quality_tools_2": {
+            "model": "warhost:item/legacy/automation_worksite_upgrade_quality_tools_2_item"
+        },
+        "variant=quality_tools_3": {
+            "model": "warhost:item/legacy/automation_worksite_upgrade_quality_tools_3_item"
+        },
+        "variant=chunkloader_basic": {
+            "model": "warhost:item/legacy/automation_worksite_upgrade_chunkloader_basic_item"
+        },
+        "variant=chunkloader_quarry": {
+            "model": "warhost:item/legacy/automation_worksite_upgrade_chunkloader_quarry_item"
+        }
+    }
+}

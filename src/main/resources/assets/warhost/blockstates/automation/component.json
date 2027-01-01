@@ -1,0 +1,31 @@
+{
+    "variants": {
+        "variant=wooden_gear": {
+            "model": "warhost:item/legacy/automation_component_wooden_gear_item"
+        },
+        "variant=iron_gear": {
+            "model": "warhost:item/legacy/automation_component_iron_gear_item"
+        },
+        "variant=steel_gear": {
+            "model": "warhost:item/legacy/automation_component_steel_gear_item"
+        },
+        "variant=wooden_bearings": {
+            "model": "warhost:item/legacy/automation_component_wooden_bearings_item"
+        },
+        "variant=iron_bearings": {
+            "model": "warhost:item/legacy/automation_component_iron_bearings_item"
+        },
+        "variant=steel_bearings": {
+            "model": "warhost:item/legacy/automation_component_steel_bearings_item"
+        },
+        "variant=wooden_shaft": {
+            "model": "warhost:item/legacy/automation_component_wooden_shaft_item"
+        },
+        "variant=iron_shaft": {
+            "model": "warhost:item/legacy/automation_component_iron_shaft_item"
+        },
+        "variant=steel_shaft": {
+            "model": "warhost:item/legacy/automation_component_steel_shaft_item"
+        }
+    }
+}

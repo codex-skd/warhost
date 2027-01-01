@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "": {
+            "model": "warhost:block/legacy/npc_headquarters_model"
+        }
+    }
+}

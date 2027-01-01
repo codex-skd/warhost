@@ -1,0 +1,12 @@
+{
+    "parent": "minecraft:block/cube",
+    "textures": {
+        "particle": "warhost:blocks/automation/quarry_front",
+        "down": "warhost:blocks/automation/quarry_bottom",
+        "up": "warhost:blocks/automation/quarry_top",
+        "north": "warhost:blocks/automation/quarry_front",
+        "east": "warhost:blocks/automation/quarry_right",
+        "south": "warhost:blocks/automation/quarry_rear_inactive",
+        "west": "warhost:blocks/automation/quarry_left"
+    }
+}

@@ -1,0 +1,179 @@
+plugins {
+    id 'java-library'
+    id 'maven-publish'
+    id 'net.neoforged.moddev' version '2.0.142'
+    id 'idea'
+}
+
+tasks.named('wrapper', Wrapper).configure {
+    distributionType = Wrapper.DistributionType.BIN
+}
+
+version = mod_version
+group = mod_group_id
+
+sourceSets.main.resources {
+    srcDir('src/generated/resources')
+    exclude("**/*.bbmodel")
+    exclude("src/generated/**/.cache")
+}
+
+repositories {
+    flatDir {
+        dir('libs')
+    }
+    exclusiveContent {
+        forRepository { maven { url = "https://cursemaven.com" } }
+        filter { includeGroup "curse.maven" }
+    }
+}
+
+base {
+    archivesName = "${mod_id}-${minecraft_version}-neoforge-${neo_version}"
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+configurations {
+    // Mods loaded only in the interactive runs: copied into run/mods by prepareRunMods (never on the gameTest classpath)
+    comfortsRuntime
+    combatRuntime
+    // A9: Epic Fight (optional compat), NOT loaded in any run yet; only resolved to inspect its API
+    epicFightRuntime
+}
+
+neoForge {
+    version = project.neo_version
+
+    runs {
+        client {
+            client()
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+        }
+
+        server {
+            server()
+            programArgument '--nogui'
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+        }
+
+        gameTestServer {
+            type = "gameTestServer"
+            // Own game dir so it does not pick up run/mods (Comforts/Better Combat are interactive-only)
+            gameDirectory = project.layout.projectDirectory.dir("run/gametest")
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+        }
+
+        data {
+            clientData()
+            programArguments.addAll '--mod', project.mod_id, '--all', '--output', file('src/generated/resources/').getAbsolutePath(), '--existing', file('src/main/resources/').getAbsolutePath()
+        }
+
+        configureEach {
+            systemProperty 'forge.logging.markers', 'REGISTRIES'
+            logLevel = org.slf4j.event.Level.DEBUG
+        }
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet(sourceSets.main)
+        }
+    }
+}
+
+configurations {
+    runtimeClasspath.extendsFrom localRuntime
+}
+
+dependencies {
+    // Sibling mods are optional: -PwithoutSiblings runs without them (e.g. runGameTestServer -PwithoutSiblings)
+    if (!project.hasProperty("withoutSiblings")) {
+        localRuntime "curse.maven:rustic-hearth-1747262:9204816"
+        localRuntime "curse.maven:enchanters-bench-1742241:9680584"
+        localRuntime "curse.maven:steeped-1740348:9541009"
+        localRuntime "curse.maven:primitive-menagerie-1744360:9811673"
+        localRuntime "curse.maven:soulbound-summoner-1746434:9193406"
+        localRuntime "curse.maven:mobweave-core-1743225:9723349"
+    }
+    localRuntime "curse.maven:waystones-245755:9626089"
+    localRuntime "curse.maven:balm-531761:9406246"
+    // Comforts bundles SpectreLib, whose login sync payload breaks GameTest mock players:
+    // load it only in the interactive runs (client/server), never in runGameTestServer.
+    comfortsRuntime "curse.maven:comforts-276951:7515858"
+    // A8 test only (client/server runs): Better Combat + Better Mob Combat Reimagined and their required libs
+    combatRuntime "curse.maven:better-mob-combat-reimagined-1606434:9623121"
+    combatRuntime "curse.maven:better-combat-by-daedelus-639842:8430183"
+    combatRuntime "curse.maven:cloth-config-348521:5729127"
+    combatRuntime "curse.maven:playeranimator-658587:7389814"
+    // A9.0: Epic Fight 21.17.3.1 (NeoForge 1.21.1)
+    epicFightRuntime "curse.maven:epic-fight-405076:8175609"
+    // A9.1: optional Epic Fight compatibility; compile-only so the gametest runtime never loads it
+    compileOnly "curse.maven:epic-fight-405076:8175609"
+}
+
+var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {
+    var replaceProperties = [
+            minecraft_version      : minecraft_version,
+            minecraft_version_range: minecraft_version_range,
+            neo_version            : neo_version,
+            loader_version_range   : loader_version_range,
+            mod_id                 : mod_id,
+            mod_name               : mod_name,
+            mod_license            : mod_license,
+            mod_version            : mod_version,
+    ]
+    inputs.properties replaceProperties
+    expand replaceProperties
+    from "src/main/resources/templates"
+    into "build/generated/sources/modMetadata"
+}
+sourceSets.main.resources.srcDir generateModMetadata
+neoForge.ideSyncTask generateModMetadata
+
+publishing {
+    publications {
+        register('mavenJava', MavenPublication) {
+            from components.java
+        }
+    }
+    repositories {
+        maven {
+            url "file://${project.projectDir}/repo"
+        }
+    }
+}
+
+tasks.withType(Jar).configureEach {
+    // Bundle the GPL-3.0 license and the attribution notice into every artifact.
+    from(rootProject.file('LICENSE'))
+    from(rootProject.file('NOTICE'))
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+idea {
+    module {
+        downloadSources = true
+        downloadJavadoc = true
+    }
+}
+
+// Interactive runs (client/server) pick these jars up from run/mods; runGameTestServer does not load them.
+// (additionalRuntimeClasspathConfiguration puts jars on the legacy classpath, where FML does not discover mods.)
+tasks.register("prepareRunMods", Sync) {
+    from configurations.comfortsRuntime
+    if (project.hasProperty("epicfight")) {
+        // -Pepicfight: test Epic Fight instead of Better Combat (the two must not be loaded together)
+        from configurations.epicFightRuntime
+    } else {
+        from configurations.combatRuntime
+    }
+    into layout.projectDirectory.dir("run/mods")
+}
+tasks.matching { it.name == "runClient" || it.name == "runServer" }.configureEach {
+    dependsOn "prepareRunMods"
+}
+

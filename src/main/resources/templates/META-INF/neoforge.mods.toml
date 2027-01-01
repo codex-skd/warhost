@@ -1,0 +1,82 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+logoFile="icon.png"
+credits="Port and continuation of Ancient Warfare 2 by Shadowmage (John Cummens) and P3pp3rF1y, with contributions from the Ancient Warfare team. Warhost is an unofficial port, GPL-3.0-or-later."
+authors="Stalking Dragons; original Ancient Warfare 2 by Shadowmage, P3pp3rF1y"
+description='''A NeoForge 1.21.1 port and continuation of Ancient Warfare 2: factions, NPC armies, the AW structure template system, automation worksites and siege vehicles.'''
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[${neo_version},)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="waystones"
+    type="optional"
+    versionRange="[21.1.46,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="comforts"
+    type="optional"
+    versionRange="[9.0.5,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="epicfight"
+    type="optional"
+    versionRange="[21,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="rustic_hearth"
+    type="optional"
+    versionRange="[0.0.0-beta.1,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="enchanters_bench"
+    type="optional"
+    versionRange="[0.0.0-beta.6,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="steeped"
+    type="optional"
+    versionRange="[0.0.0-beta.6,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="primitive_menagerie"
+    type="optional"
+    versionRange="[0.0.0-beta.2,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="soulbound_summoner"
+    type="optional"
+    versionRange="[0.0.0-beta.1,)"
+    ordering="NONE"
+    side="BOTH"

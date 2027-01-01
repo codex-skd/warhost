@@ -1,0 +1,70 @@
+package com.skd.warhost.npc.ai.owned;
+
+import com.skd.warhost.core.util.WorldTools;
+import com.skd.warhost.npc.ai.NpcAI;
+import com.skd.warhost.npc.config.AWNPCStatics;
+import com.skd.warhost.npc.entity.NpcPlayerOwned;
+import net.minecraft.core.BlockPos;
+
+import java.util.Optional;
+
+public class NpcAIPlayerOwnedGetFood extends NpcAI<NpcPlayerOwned> {
+    public NpcAIPlayerOwnedGetFood(NpcPlayerOwned npc) {
+        super(npc);
+        setMutexBits(MOVE + ATTACK + HUNGRY);
+        flagMove();
+    }
+
+    @Override
+    public boolean canUse() {
+        if (!super.canUse()) {
+            return false;
+        }
+        return npc.requiresUpkeep() && npc.getUpkeepPoint().isPresent()
+                && (npc.getFoodRemaining() == 0 || (isGettingFood() && npc.getFoodRemaining() < npc.getUpkeepAmount()))
+                && npc.getUpkeepDimensionId() == npc.level().dimension().location().hashCode();
+    }
+
+    private boolean isGettingFood() {
+        return (npc.getAITasks() & TASK_UPKEEP) != 0;
+    }
+
+    /*
+     * Execute a one shot task or start executing a continuous task
+     */
+    @Override
+    public void start() {
+        npc.addAITask(TASK_UPKEEP);
+    }
+
+    /*
+     * Updates the task
+     */
+    @Override
+    public void tick() {
+        npc.getUpkeepPoint().ifPresent(pos -> {
+            double dist = npc.getDistanceSq(pos.getX() + 0.5d, pos.getY(), pos.getZ() + 0.5d);
+            if (dist > AWNPCStatics.npcActionRange * AWNPCStatics.npcActionRange) {
+                npc.addAITask(TASK_MOVE);
+                moveToPosition(pos, dist);
+            } else {
+                npc.removeAITask(TASK_MOVE);
+                tryUpkeep(pos);
+            }
+        });
+    }
+
+    /*
+     * Resets the task
+     */
+    @Override
+    public void stop() {
+        moveRetryDelay = 0;
+        npc.removeAITask(TASK_UPKEEP + TASK_MOVE);
+    }
+
+    private void tryUpkeep(BlockPos pos) {
+        Optional.ofNullable(WorldTools.getItemHandlerFromTile(npc.level(), pos, npc.getUpkeepBlockSide()))
+                .ifPresent(h -> npc.withdrawFood(h));
+    }
+}

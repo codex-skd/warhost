@@ -1,0 +1,9 @@
+{
+    "parent": "minecraft:block/cube_bottom_top",
+    "textures": {
+        "top": "warhost:blocks/structure/builder_top",
+        "bottom": "warhost:blocks/structure/builder_bottom",
+        "side": "warhost:blocks/structure/builder_side",
+        "particle": "warhost:blocks/structure/builder_side"
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "variants": {
+        "lit=true": {
+            "model": "warhost:block/structure/brazier_ember_on"
+        },
+        "lit=false": {
+            "model": "warhost:block/structure/brazier_ember_off"
+        }
+    }
+}

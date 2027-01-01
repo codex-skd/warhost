@@ -1,0 +1,7 @@
+{
+    "parent": "warhost:block/structure/coin_stack_56",
+    "textures": {
+        "0": "warhost:blocks/structure/stag_stack",
+        "particle": "warhost:blocks/structure/stag_stack"
+    }
+}

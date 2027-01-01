@@ -1,0 +1,6 @@
+{
+    "parent": "warhost:block/automation/warehouse_stock_linker",
+    "textures": {
+        "texture": "warhost:blocks/automation/warehouse_stock_linker_on"
+    }
+}

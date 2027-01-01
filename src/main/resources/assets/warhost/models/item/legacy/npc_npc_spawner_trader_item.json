@@ -1,0 +1,9 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "warhost:items/npc/spawner_base",
+        "layer1": "warhost:items/npc/spawner_overlay_bottom",
+        "layer2": "warhost:items/npc/spawner_overlay_top",
+        "layer3": "warhost:items/npc/spawner_trader"
+    }
+}

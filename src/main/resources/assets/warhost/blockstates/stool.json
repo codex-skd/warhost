@@ -1,0 +1,22 @@
+{
+    "variants": {
+        "variant=oak": {
+            "model": "warhost:block/structure/stool_oak"
+        },
+        "variant=spruce": {
+            "model": "warhost:block/structure/stool_spruce"
+        },
+        "variant=birch": {
+            "model": "warhost:block/structure/stool_birch"
+        },
+        "variant=jungle": {
+            "model": "warhost:block/structure/stool_jungle"
+        },
+        "variant=acacia": {
+            "model": "warhost:block/structure/stool_acacia"
+        },
+        "variant=dark_oak": {
+            "model": "warhost:block/structure/stool_dark_oak"
+        }
+    }
+}

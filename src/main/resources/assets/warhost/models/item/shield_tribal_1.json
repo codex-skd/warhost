@@ -1,0 +1,11 @@
+{
+  "parent": "warhost:item/npc/shield_tribal_1",
+  "overrides": [
+    {
+      "predicate": {
+        "blocking": 1.0
+      },
+      "model": "warhost:item/npc/shield_tribal_1_blocking"
+    }
+  ]
+}
